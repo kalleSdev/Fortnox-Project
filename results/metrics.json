@@ -1,0 +1,199 @@
+{
+  "runs": {
+    "zero_shot_600": {
+      "batch": "A",
+      "n": 600,
+      "real_division_pct": 100.0,
+      "real_group_pct": 99.7,
+      "well_formed_pct": 84.5,
+      "valid_code_pct": 74.7,
+      "division_agreement_pct": 61.8,
+      "division_agreement_ci95": [
+        57.9,
+        65.6
+      ]
+    },
+    "zero_shot_500_adjudicated": {
+      "batch": "B",
+      "n": 500,
+      "real_division_pct": 100.0,
+      "real_group_pct": 100.0,
+      "well_formed_pct": 84.0,
+      "valid_code_pct": 74.8,
+      "division_agreement_pct": 60.8,
+      "division_agreement_ci95": [
+        56.5,
+        65.0
+      ]
+    },
+    "few_shot_115": {
+      "batch": "C",
+      "n": 115,
+      "real_division_pct": 100.0,
+      "real_group_pct": 100.0,
+      "well_formed_pct": 100.0,
+      "valid_code_pct": 93.0,
+      "division_agreement_pct": 61.7,
+      "division_agreement_ci95": [
+        52.6,
+        70.1
+      ]
+    },
+    "few_shot_100_repeat": {
+      "batch": "D",
+      "n": 100,
+      "real_division_pct": 100.0,
+      "real_group_pct": 100.0,
+      "well_formed_pct": 100.0,
+      "valid_code_pct": 91.0,
+      "division_agreement_pct": 59.0,
+      "division_agreement_ci95": [
+        49.2,
+        68.1
+      ]
+    }
+  },
+  "common_evaluation_set": {
+    "n": 100,
+    "first_row": 1,
+    "last_row": 100,
+    "note": "Rows covered by all three prompt runs. Used for every prompt comparison so the arms are scored on identical descriptions."
+  },
+  "zero_vs_few_shot": {
+    "zero_shot": {
+      "n": 100,
+      "real_division_pct": 100.0,
+      "real_group_pct": 98.0,
+      "well_formed_pct": 68.0,
+      "valid_code_pct": 57.0,
+      "division_agreement_pct": 61.0,
+      "division_agreement_ci95": [
+        51.2,
+        70.0
+      ]
+    },
+    "few_shot": {
+      "n": 100,
+      "real_division_pct": 100.0,
+      "real_group_pct": 100.0,
+      "well_formed_pct": 100.0,
+      "valid_code_pct": 93.0,
+      "division_agreement_pct": 61.0,
+      "division_agreement_ci95": [
+        51.2,
+        70.0
+      ]
+    },
+    "agreement_between_runs": {
+      "n": 100,
+      "same_full_code_pct": 48.0,
+      "same_division_pct": 91.0
+    },
+    "mcnemar_on_division": {
+      "a_only": 2,
+      "b_only": 2,
+      "p_value": 1.0
+    }
+  },
+  "repeat_stability_few_shot": {
+    "n": 100,
+    "same_full_code_pct": 79.0,
+    "same_division_pct": 94.0
+  },
+  "few_shot_repeat_run": {
+    "n": 100,
+    "real_division_pct": 100.0,
+    "real_group_pct": 100.0,
+    "well_formed_pct": 100.0,
+    "valid_code_pct": 91.0,
+    "division_agreement_pct": 59.0,
+    "division_agreement_ci95": [
+      49.2,
+      68.1
+    ]
+  },
+  "adjudication_written_cases": {
+    "correct": 29,
+    "acceptable": 11
+  },
+  "adjudication_totals": {
+    "rows_reviewed_by_hand": 500,
+    "conflicts_with_existing_label": 196,
+    "verdict_correct": 456,
+    "verdict_acceptable": 44,
+    "verdict_incorrect": 0,
+    "conflicts_correct": 152,
+    "conflicts_acceptable": 44,
+    "note": "All 500 predictions were graded by hand against the SNI 2025 documentation, including the rows that already agreed with the existing label. Written per case reasoning survives for 40 of them, in runs/adjudication_sample.csv. One reviewer, not blinded to which code came from the model."
+  },
+  "sampling": {
+    "corpus_rows": 170944,
+    "sample_rows": 500,
+    "by_sector": {
+      "M": {
+        "corpus_pct": 23.2,
+        "sample_pct": 17.0
+      },
+      "L": {
+        "corpus_pct": 13.1,
+        "sample_pct": 11.4
+      },
+      "G": {
+        "corpus_pct": 12.2,
+        "sample_pct": 23.0
+      },
+      "F": {
+        "corpus_pct": 11.0,
+        "sample_pct": 12.2
+      },
+      "J": {
+        "corpus_pct": 7.7,
+        "sample_pct": 8.8
+      },
+      "I": {
+        "corpus_pct": 5.8,
+        "sample_pct": 1.8
+      },
+      "K": {
+        "corpus_pct": 4.2,
+        "sample_pct": 6.4
+      },
+      "N": {
+        "corpus_pct": 4.0,
+        "sample_pct": 4.8
+      },
+      "Q": {
+        "corpus_pct": 3.9,
+        "sample_pct": 1.0
+      },
+      "C": {
+        "corpus_pct": 3.1,
+        "sample_pct": 4.2
+      },
+      "H": {
+        "corpus_pct": 2.9,
+        "sample_pct": 2.0
+      },
+      "S": {
+        "corpus_pct": 2.7,
+        "sample_pct": 1.6
+      },
+      "R": {
+        "corpus_pct": 2.5,
+        "sample_pct": 1.0
+      },
+      "P": {
+        "corpus_pct": 1.9,
+        "sample_pct": 1.0
+      },
+      "A": {
+        "corpus_pct": 1.6,
+        "sample_pct": 2.8
+      },
+      "D": {
+        "corpus_pct": 0.2,
+        "sample_pct": 1.0
+      }
+    }
+  }
+}

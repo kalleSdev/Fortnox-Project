@@ -1,0 +1,10 @@
+{
+  "model": "linearsvc",
+  "corpus_rows": 170944,
+  "distinct_codes": 54,
+  "train_rows": 153399,
+  "random_test_rows": 17045,
+  "random_test_agreement": 0.6818,
+  "gpt_comparison_rows": 500,
+  "gpt_comparison_agreement": 0.524
+}
