@@ -1,0 +1,501 @@
+row_id,registry_code,model_code_raw,model_code,is_valid_sni,explanation
+1,A_01,01.50,0150,0,Verksamheten omfattar både jordbruk och djurhållning.
+2,A_02,70.220,70220,1,Konsultverksamhet inom företagsledning och organisationsfrågor.
+3,L_68,43320,43320,1,"Företaget arbetar med snickeri, målning och monteringsarbeten, vilket faller under byggnadssnickeriarbeten."
+4,F_43,41.20,4120,0,Byggnadsverksamhet avser uppförande av byggnader.
+5,K_64,64190,64190,1,Verksamheten omfattar bankrörelse och finansiella tjänster som beskrivs i lagen om bank och finansieringsrörelse.
+6,K_64,64190,64190,1,"Verksamheten omfattar bankrörelse och finansiella tjänster, vilket faller under kategorin ""Annat bankväsen""."
+7,K_64,64190,64190,1,"Filialen bedriver bankverksamhet inklusive insättningar, utlåning och betalningsförmedling."
+8,K_64,64190,64190,1,"Verksamheten omfattar bankrörelse och finansiell verksamhet, vilket faller under annan bankverksamhet."
+9,M_71,71124,71124,1,"Verksamheten omfattar teknisk rådgivning och klassificering av fartyg, vilket faller under teknisk konsultverksamhet inom sjöfart."
+10,G_46,46.490,46490,0,Företaget sysslar med partihandel av diverse textilprodukter och fästanordningar.
+11,P_85,85.590,85590,0,"Verksamheten handlar om språkutbildning, vilket faller under ""Annan övrig utbildning""."
+12,M_71,71200,71200,1,"Verksamheten omfattar teknisk provning och rådgivning, vilket faller under teknisk provning och analys."
+13,P_85,85.59,8559,0,"Verksamheten handlar om utbildningstjänster, vilket faller under annan övrig utbildning."
+14,G_46,47.65,4765,0,Verksamheten handlar om detaljhandel med spel och leksaker.
+15,M_70,46.52,4652,0,Företaget bedriver partihandel med elektroniska komponenter.
+16,M_70,66190,66190,1,"Verksamheten omfattar rådgivning och tjänster inom kapitalstruktur, företagsstrategi, företagsförvärv samt investeringar, vilket faller under andra stödtjänster till finansiella tjänster."
+17,K_66,63.11,6311,0,Verksamheten avser tillhandahållande av elektroniska informationstjänster.
+18,G_46,46.460,46460,1,Handel med läkemedel och medicinska tillbehör.
+19,G_46,46742,46742,1,Försäljning av VVS-material faller under partihandel med VVS-varor.
+20,L_68,68203,68203,1,Uthyrning och förvaltning av egna eller arrenderade bostäder.
+21,K_64,66199,66199,0,"Verksamheten omfattar investerings- och finansiell rådgivning samt konsulttjänster, vilket passar in under andra stödtjänster till finansiella tjänster."
+22,G_46,62.01,6201,0,Försäljning och service av datormjukvara faller under kategorin dataprogrammering.
+23,F_42,42120,42120,1,Verksamheten avser byggande av järnvägar och tunnelbanor.
+24,L_68,68201,68201,1,Uthyrning av fastigheter.
+25,G_46,46.710,46710,1,"Företaget bedriver handel med oljeprodukter och svetsprodukter, vilket faller under partihandel med bränslen och liknande produkter."
+26,G_46,46.690,46690,0,Verksamheten omfattar handel med vapen och ammunition.
+27,C_28,28990,28990,1,Tillverkning av maskiner och utrustning för specifika ändamål som inte klassificeras annorstädes.
+28,M_71,62010,62010,1,Verksamheten omfattar IT-tjänster och datorhjälpande teknik för industrin.
+29,N_77,46.690,46690,0,"Verksamheten omfattar försäljning och uthyrning av metallcontainrar, vilket faller under partihandel med andra maskiner och utrustning."
+30,L_68,68.320,68320,1,Förvaltning av fastigheter åt andra.
+31,J_58,47.910,47910,0,Försäljning av böcker och broschyrmaterial.
+32,K_66,70220,70220,1,"Företaget marknadsför aktieanalys och aktiehandelstjänster, vilket faller under konsultverksamhet avseende företags organisation."
+33,G_46,45310,45310,1,Försäljning av delar och tillbehör till motorfordon.
+34,I_55,71121,71121,1,Teknisk konsultverksamhet inom bygg- och anläggningsteknik.
+35,G_46,46.52.00,465200,0,"Företaget säljer elektroniska komponenter, vilket faller under partihandel med elektroniska och telekommunikationskomponenter."
+36,G_46,46.450,46450,1,Försäljning av hårvårdsprodukter faller under partihandel med parfym och kosmetika.
+37,L_68,68201,68201,1,Uthyrning av fastigheter faller under denna kod.
+38,G_46,46.460,46460,1,Handel med medicinsk utrustning.
+39,G_46,46620,46620,1,"Företaget är inriktat på distribution av mekaniska och elektroniska produkter, vilket passar in under partihandel med verktygsmaskiner och annan industriell utrustning."
+40,H_49,49410,49410,1,Verksamheten omfattar vägtransport av gods.
+41,G_46,46.760,46760,0,"Grosshandel med andra halvfabrikat, inklusive sten och mineraler."
+42,N_78,71121,71121,1,Konsultverksamhet inom byggledning och elektronikutveckling.
+43,F_41,43320,43320,1,"Verksamheten omfattar byggnationer och renoveringar inom snickeri och målning, vilket faller under byggnadssnickeriarbeten."
+44,G_45,46180,46180,1,"Företaget förmedlar affärer för utrustning till bilindustrin, vilket passar in under partihandel med diverse övriga maskiner och utrustning."
+45,G_46,46.73,4673,0,Verksamheten handlar om partihandel med virke och andra byggmaterial.
+46,G_46,46.460,46460,1,Försäljning och distribution av medicinsk utrustning.
+47,M_72,72.110,72110,1,Forskning och utveckling inom naturvetenskap.
+48,G_46,46.610,46610,1,"Försäljning och marknadsföring av jord- och skogsbruksmaskiner passar in under partihandel med jordbruksmaskiner, -utrustning och -tillbehör."
+49,J_62,61.200,61200,1,Verksamheten omfattar internetleverantörstjänster.
+50,M_69,69201,69201,1,Verksamheten omfattar redovisning och revision.
+51,C_26,26510,26510,1,"Företaget tillverkar och säljer mätteknisk apparatur, vilket faller under tillverkning av instrument och apparater för mätning, provning och navigering."
+52,K_66,64921,64921,0,"Företaget bedriver utlåningsverksamhet till privatpersoner, vilket klassificeras under annan kreditgivning."
+53,G_47,74201,74201,1,"Verksamheten omfattar studiofotografering och fotodetaljhandel, vilket faller under fotografisk verksamhet."
+54,R_90,90010,90010,1,"Verksamheten omfattar konsertverksamhet och musikproduktion, vilket faller under artistisk verksamhet."
+55,J_62,62020,62020,1,"Verksamheten avser it-tjänster, vilket omfattas av konsultverksamhet inom datateknik."
+56,M_74,25.62,2562,0,Legotillverkning av mekaniska komponenter faller under bearbetning av metall.
+57,K_66,66.19.10,661910,0,Verksamheten omfattar mottagande och vidarebefordran av order samt investeringsrådgivning avseende finansiella instrument.
+58,J_62,62010,62010,1,"Verksamheten omfattar formgivning och utveckling av webbsidor, vilket faller under dataprogrammeringstjänster."
+59,N_82,85.59,8559,0,"Verksamheten omfattar utbildning och konferensverksamhet, vilket faller under annan övrig utbildning."
+60,F_41,71121,71121,1,Konsultverksamhet inom projektledning och projektering av konstruktioner.
+61,M_70,71121,71121,1,"Verksamheten omfattar teknisk rådgivning inom VA, projektledning och besiktningar, vilket faller under teknisk konsultverksamhet inom bygg- och anläggningsteknik."
+62,R_90,90.04,9004,0,"Verksamheten omfattar kulturevenemang och föreläsningar, vilket faller under konstnärlig och underhållningsverksamhet."
+63,P_85,85.59,8559,0,"Verksamheten handlar om utbildning och kursverksamhet, vilket faller under ""Annan övrig utbildning""."
+64,D_35,35110,35110,1,Verksamheten handlar om produktion av elektricitet genom vindkraft.
+65,S_96,47.91,4791,0,Försäljning av diverse friskhetsprodukter och hälsovårdsrelaterade produkter.
+66,G_46,46900,46900,1,Verksamheten omfattar grossist- och distributionsverksamhet inom partihandel med ett brett sortiment av varor.
+67,C_18,82.19,8219,0,"Verksamheten handlar om hantering av trycksaksproduktion, vilket faller under övriga kontorstjänster."
+68,G_46,46.690,46690,0,"Företaget bedriver marknadsföring och försäljning av produkter inom maskin, metall och plastindustrin, vilket faller under partihandel med diverse andra maskiner och utrustning."
+69,M_74,74.300,74300,1,"Verksamheten avser översättningstjänster, vilket faller under SNI-koden för översättnings- och tolkverksamhet."
+70,K_66,82990,82990,1,Verksamheten omfattar administrativa stödtjänster och marknadsföring.
+71,M_74,70220,70220,1,"Verksamheten handlar om konsulttjänster inom företagsorganisation, inklusive marknadsföring och utbildning."
+72,L_68,68203,68203,1,Uthyrning av andra lokaler och fastigheter.
+73,M_72,72.19,7219,0,Verksamheten handlar om forskning och undersökning inom hälso- och sjukvårdsområdet.
+74,K_64,64.30,6430,0,"Verksamheten avser investeringsverksamhet, vilket faller under kategorin för förvaltning av investeringsfonder."
+75,M_70,70220,70220,1,"Verksamheten handlar om konsulttjänster inom varumärkesutveckling, vilket faller under PR och kommunikation."
+76,K_66,66300,66300,0,Investeringsförvaltning faller under fondförvaltning och liknande finansiella tjänster.
+77,G_46,46510,46510,1,Återförsäljning av programvaror faller under partihandel med datorer och kringutrustning samt programvara.
+78,L_68,55.10,5510,0,"Verksamheten omfattar hotell och liknande logiverksamhet, vilket är mest relevant."
+79,G_46,47.77,4777,0,Detaljhandel med smycken faller under kategorin specialiserad butikshandel med guldsmedsvaror och smycken.
+80,G_46,47641,47641,1,Försäljning av sportartiklar och sportutrustning.
+81,K_64,64190,64190,1,Verksamheten omfattar bankrörelse och finansiella tjänster som beskrivs i lagen om bank- och finansieringsrörelse.
+82,K_66,64190,64190,1,Verksamheten omfattar bankrörelse och annan finansiell verksamhet.
+83,K_64,64190,64190,1,"Verksamheten avser bankverksamhet och finansiering, vilket faller under annan bankverksamhet."
+84,G_46,30120,30120,1,Tillverkning och försäljning av båtar och marina motorer.
+85,J_62,62010,62010,1,Verksamheten omfattar programmering och systemutveckling inom IT-branschen.
+86,G_46,10890,10890,1,"Tillverkning av andra livsmedel, vilket inkluderar kosttillskott."
+87,Q_86,86211,86211,1,"Verksamheten avser läkarmottagning, vilket faller under allmän läkarverksamhet."
+88,H_52,52.290,52290,1,Verksamheten omfattar tjänster relaterade till transport och lagerhållning samt tullhantering.
+89,F_42,39.00,3900,0,Verksamheten handlar om behandling och hantering av avfall och rökgaser.
+90,G_45,45310,45310,1,Företaget handlar och agerar som agent inom biltillbehörsbranschen.
+91,F_41,41.200,41200,1,Huvudverksamheten är byggentreprenad och anläggningsverksamhet.
+92,G_46,46.690,46690,0,Filialen bedriver handel med medicinska instrument och apparater.
+93,K_64,66120,66120,1,"Verksamheten omfattar finansiell rådgivning och mäkleri av värdepapper, derivat och valutor."
+94,G_46,47.710,47710,0,Försäljning av kläder i specialiserade butiker.
+95,G_46,46310,46310,1,"Företaget handlar med potatisprodukter, vilket faller under partihandel med frukt och grönsaker."
+96,I_56,56100,56100,1,Verksamheten handlar främst om att driva restaurangrörelse.
+97,G_46,46.740,46740,0,"Företaget är inriktat på försäljning och marknadsföring av järnvägsmaterial, vilket faller under partihandel med järnvägsutrustning."
+98,J_62,62020,62020,1,Konsultverksamhet inom IT-området.
+99,F_42,41.200,41200,1,Verksamheten avser byggentreprenad.
+100,M_71,41.200,41200,1,"Företaget är främst inriktat på byggnationer och byggprojektering, vilket faller under byggande av bostadshus och andra byggnader."
+101,M_73,46.510,46510,1,Försäljning av mjukvaruprodukter faller under partihandel med datorer och kringutrustning.
+102,M_69,69201,69201,1,"Företaget erbjuder redovisningstjänster, vilket faller under bokförings- och redovisningstjänster."
+103,J_62,62090,62090,1,Filialen erbjuder diverse IT-tjänster.
+104,F_43,16231,16231,1,"Företaget bedriver byggnadssnickeri, vilket faller under tillverkning av byggnadssnickerier."
+105,C_18,18121,18121,1,"Företaget tillhandahåller tryckfärger och tekniska tjänster för dekoration av dryckesburkar, vilket faller under tryckning."
+106,G_46,46.49,4649,0,"Företaget handlar med kontorsmaterial, vilket faller under partihandel med diverse övriga hushållsvaror."
+107,F_42,41.200,41200,1,"Företaget bedriver verksamhet inom byggentreprenad och anläggning, vilket omfattas av denna kod."
+108,F_43,46.74,4674,0,"Företaget säljer och distribuerar uppvärmningsanläggningar, vilket faller under partihandel med VVS-varor."
+109,M_71,71122,71122,1,Konsultverksamhet och ingenjörsverksamhet inom mekanik och plast faller under teknisk konsultverksamhet inom industriteknik.
+110,N_78,78.10,7810,0,Verksamheten handlar om rekrytering och bemanning av personal inom hälso- och sjukvård.
+111,J_61,26.110,26110,1,"Företaget säljer elektroniska komponenter, vilket faller under tillverkning av elektroniska komponenter."
+112,M_70,70220,70220,1,"Verksamheten består huvudsakligen av finansiell och strategisk rådgivning samt konsulttjänster, vilket faller under ""Konsultverksamhet avseende företags organisation""."
+113,J_62,62010,62010,1,Utveckling och försäljning av programvara för tidrapportering och fakturering.
+114,Q_86,86.230,86230,1,Verksamheten avser tandvård.
+115,J_61,62010,62010,1,"Företaget är främst inriktat på tillverkning, marknadsföring och försäljning av datornätverk samt tillhörande tjänster, vilket faller under dataprogrammering och konsultverksamhet."
+116,F_41,41.200,41200,1,Nybyggnationer och byggverksamhet.
+117,R_90,70210,70210,1,Konsultverksamhet inom media faller under verksamhetskonsulttjänster.
+118,F_43,41200,41200,1,Byggverksamhet som omfattar entreprenadarbete inom byggbranschen.
+119,F_41,41.200,41200,1,Byggverksamhet är den huvudsakliga verksamheten.
+120,G_46,46462,46462,0,Försäljning och service av medicinsk utrustning faller under partihandel med medicinsk utrustning.
+121,G_46,46761,46761,1,Försäljning av plastpåsar och film faller under partihandel med emballage.
+122,C_18,59110,59110,1,"Företaget bedriver mediaproduktion, vilket faller under produktion av film, video och TV-program."
+123,G_46,46.750,46750,1,"Verksamheten omfattar distribution och marknadsföring av kemiska produkter, vilket faller under partihandel med kemiska produkter."
+124,F_43,43221,43221,1,"Verksamheten avser installation av VVS-system, vilket omfattas av denna kod."
+125,J_62,62020,62020,1,"Verksamheten handlar om IT-säkerhetsrådgivning och lösningar, vilket faller under konsultverksamhet inom IT."
+126,J_58,73.12,7312,0,"Verksamheten handlar om annonsförsäljning, vilket faller under reklamverksamhet."
+127,C_33,25.110,25110,1,"Företaget bedriver svetsning av rör, vilket faller under tillverkning av metallkonstruktioner och delar av metall."
+128,N_79,79.110,79110,1,Verksamheten omfattar drift av en resebyrå och organisering av resor.
+129,S_95,62010,62010,1,"Verksamheten omfattar datorprogrammering och datakonsultverksamhet, vilket är centralt för översättning, lokalisering och datorservice."
+130,G_46,46.190,46190,1,"Verksamheten handlar om att utveckla marknaden och ta emot beställningar, vilket passar in under partihandel med diverse varor."
+131,G_46,46742,46742,1,"Företaget säljer rörkopplingar till grossister, vilket faller under partihandel med VVS-varor."
+132,G_46,46.69,4669,0,Försäljning av elmotorer och generatorer faller under partihandel med diverse andra maskiner och utrustning.
+133,F_43,43210,43210,1,Verksamheten avser elinstallationer.
+134,L_68,68203,68203,1,"Företaget äger och förvaltar fastigheter, vilket faller under uthyrning och förvaltning av egna eller arrenderade, andra lokaler."
+135,G_47,25999,25999,1,"Tillverkning av diverse metallvaror, ej klassificerade på annan plats."
+136,N_81,81100,81100,1,"Företaget erbjuder fastighetsrelaterade tjänster som fastighetsskötsel och energioptimering, vilket faller under fastighetsservice."
+137,M_70,46.160,46160,1,Verksamheten omfattar agenturrepresentation och rådgivning inom konfektionsbranschen.
+138,K_66,66190,66190,1,"Verksamheten handlar om finansiell rådgivning och kapitalanskaffning, vilket passar in under andra stödtjänster till finansiella tjänster."
+139,M_71,71.20,7120,0,"Verksamheten handlar om teknisk provning och analys, vilket inkluderar kvalitetskontroller och identifiering av kemiska substanser och mikroorganismer."
+140,N_77,77.39,7739,0,Uthyrning av arbetsmaskiner inom krossning av timmer och sopor faller under uthyrning av övriga maskiner och utrustning.
+141,S_96,46.460,46460,1,"Verksamheten omfattar import och försäljning av läkemedel och hälsovårdsprodukter, vilket faller under partihandel med läkemedel och apoteksvaror."
+142,G_46,46.31,4631,0,"Företaget handlar med frukt, vilket faller under partihandel med frukt och grönsaker."
+143,G_47,46.490,46490,0,"Företaget marknadsför och säljer sportutrustning, vilket faller under partihandel med sport- och fritidsartiklar."
+144,G_46,62020,62020,1,"Företaget erbjuder konsulttjänster inom IT, vilket faller under datakonsultverksamhet."
+145,N_78,78200,78200,1,Verksamheten avser bemanning och personaluthyrning av yrkeschaufförer.
+146,M_71,71122,71122,1,Konsultverksamhet inom fordonsindustrin faller under teknisk konsultverksamhet inom industriteknik.
+147,J_62,58110,58110,1,Förlagsverksamhet omfattar utgivning av böcker och andra publikationer.
+148,F_41,41.200,41200,1,Byggverksamhet omfattar byggande av bostadshus och andra byggnader.
+149,F_42,33120,33120,1,"Verksamheten omfattar installation och service av vindkraftverk, vilket faller under reparation av maskiner."
+150,G_46,46.72,4672,0,Försäljning av stålprodukter faller under partihandel med metaller och metallmalmer.
+151,G_46,46.73,4673,0,Handel med trävaror och maskiner.
+152,M_74,85.59,8559,0,"Verksamheten handlar om efterutbildning och kurser inom juridik, vilket faller under annan eftergymnasial utbildning."
+153,F_41,41200,41200,1,Byggande av bostadshus och andra byggnader.
+154,M_70,70220,70220,1,Verksamheten fokuserar på konsulttjänster inom marknadsföring och försäljning.
+155,C_26,46.69.19,466919,0,Försäljning av temperaturregulatorer faller under partihandel med andra maskiner och utrustning.
+156,G_47,46499,46499,1,"Företaget importerar och säljer profilprodukter, vilket faller under partihandel med diverse övriga hushållsvaror."
+157,M_71,71121,71121,1,"Företaget tillhandahåller ingenjörstjänster inom industridesign och konstruktion, vilket passar in under teknisk konsultverksamhet inom bygg- och anläggningsteknik."
+158,S_94,88991,88991,1,"Verksamheten fokuserar på socialt arbete med barn och ungdomar, inklusive mentorskap och drogprevention."
+159,F_41,32.502,32502,1,"Företaget tillverkar medicinsk utrustning, specifikt ventilationsrespiratorer."
+160,M_71,71124,71124,1,Konsulttjänster inom energibranschen faller under teknisk konsultverksamhet inom energiområdet.
+161,J_62,62.01,6201,0,"Företaget marknadsför och säljer programvara samt tillhandahåller tjänster som installation, konfigurering och teknisk support, vilket faller under dataprogrammering och datakonsultverksamhet."
+162,J_62,62010,62010,1,Konsultverksamhet och utveckling av applikationer inom IT.
+163,J_61,62010,62010,1,Utveckling och tillhandahållande av mobilapplikationer faller under programvaruproduktion.
+164,K_64,64929,64929,0,"Företaget driver en plattform för företagskrediter, vilket faller under annan kreditgivning."
+165,G_46,46731,46731,1,"Företaget säljer målarpenslar och målarborstar, vilket faller under partihandel med virke och andra byggmaterial."
+166,G_46,46.47,4647,0,"Företaget bedriver försäljning av möbler, vilket faller under partihandel med möbler."
+167,F_43,25.11,2511,0,"Företaget bedriver produktion och montering av metallkonstruktioner, vilket faller under ""Tillverkning av metallstommar och delar därav""."
+168,M_69,69.100,69100,0,Verksamheten omfattar juridiska och redovisningstjänster.
+169,G_46,46.390,46390,1,"Verksamheten omfattar handel med livsmedel, vilket faller under partihandel med övriga livsmedel."
+170,N_78,70220,70220,1,"Verksamheten omfattar företagsledning och konsulttjänster, vilket faller under ""Konsultverksamhet avseende företags organisation""."
+171,G_47,47911,47911,1,"Försäljning av kläder, accessoarer och skor via internet."
+172,F_41,02101,02101,1,"Verksamheten omfattar trädplantering, vilket faller under skogsbruk och skogsförvaltning."
+173,G_46,70220,70220,1,Konsulttjänster inom försäljning och marknadsföring faller under verksamheter för företagsrådgivning.
+174,L_68,68320,68320,1,Verksamheten avser fastighetsförvaltning och administration av fastighetstillgångar.
+175,H_49,52290,52290,1,"Verksamheten omfattar transport, packning och emballering, vilket passar in under övriga stödtjänster till transport."
+176,F_41,43341,43341,1,"Företaget bedriver byggtjänster med fokus på renovering och målning, vilket passar in under måleriarbeten."
+177,M_73,46.710,46710,1,"Företaget handlar med smörjmedel och oljeprodukter, vilket faller under partihandel med bränslen och liknande produkter."
+178,J_62,62020,62020,1,"Företaget levererar IT-tjänster och konsulttjänster, vilket faller under datakonsultverksamhet."
+179,S_96,81210,81210,1,Verksamheten omfattar städning och lokalvård.
+180,F_41,47521,47521,1,Försäljning av byggmaterial är den mest framträdande verksamheten i beskrivningen.
+181,J_62,62090,62090,1,"Verksamheten omfattar informationsteknologi och IT-tjänster, vilket passar in under ""Annan verksamhet inom informationsteknik""."
+182,G_46,32500,32500,0,Tillverkning av medicinsk och dental utrustning och instrument.
+183,M_74,71121,71121,1,Konsulttjänster inom bildesign faller under teknisk konsultverksamhet inom bygg- och anläggningsteknik.
+184,M_74,62010,62010,1,Verksamheten omfattar dataprogrammering och konsulttjänster inom IT-branschen.
+185,J_62,62020,62020,1,Företaget erbjuder tjänster inom IT-säkerhet och applikationsutveckling.
+186,C_18,18.120,18120,0,Verksamheten omfattar produktion och försäljning av trycksaker.
+187,G_46,46.460,46460,1,Verksamheten omfattar handel med mediciner och medicinska produkter.
+188,F_41,42.110,42110,1,"Verksamheten omfattar byggande av infrastruktur som tunnelbana, järnväg, vägar och broar."
+189,G_46,46.47,4647,0,"Försäljning av belysning faller under partihandel med möbler, mattor och belysningsartiklar."
+190,F_41,41.200,41200,1,Verksamheten omfattar uppförande av byggnader och byggverksamhet.
+191,M_74,74.300,74300,1,Verksamheten avser översättningstjänster.
+192,G_46,46690,46690,0,"Företaget säljer och servar tryckeri- och efterbehandlingsmaskiner, vilket faller under partihandel med diverse andra maskiner och utrustning."
+193,F_41,41.200,41200,1,"Filialen bedriver byggtjänster, vilket faller under byggande av bostadshus och andra byggnader."
+194,G_47,11070,11070,1,"Filialen producerar och säljer kombucha, vilket faller under tillverkning av läskedrycker."
+195,J_62,62010,62010,1,Utveckling och tillhandahållande av kundanpassade programvaror och applikationer.
+196,C_25,46.14,4614,0,"Företaget marknadsför och ger teknisk support för marina bränslesystem, vilket faller under partihandel med maskiner och utrustning."
+197,F_41,41.200,41200,1,Byggnadsentreprenad och byggteknisk verksamhet faller under byggande av bostadshus och andra byggnader.
+198,F_43,43330,43330,1,"Företaget är inriktat på byggtjänster och renovering av badrum, vilket omfattar plattsättning och målning."
+199,M_73,28.150,28150,1,"Företaget är verksamt inom tillverkning av kullager, vilket faller under tillverkning av lager, kugghjul och andra delar för transmission."
+200,F_41,41.200,41200,1,"Verksamheten omfattar bygg och renovering, vilket faller under byggande av bostadshus och andra byggnader."
+201,J_62,62.010,62010,1,Utveckling och forskning av mjukvara för mobila klienter och system faller under dataprogrammeringstjänster.
+202,G_46,46.69,4669,0,Försäljning av integrerade hydrauliska och elektroniska styrlösningar.
+203,M_70,78100,78100,1,Verksamheten omfattar bemanning och rekrytering.
+204,F_41,43.990,43990,0,"Verksamheten omfattar försäljning och montering av betongelement, vilket faller under övriga specialiserade bygg- och anläggningsarbeten."
+205,G_45,45.200,45200,0,"Företaget bedriver service, reparationer och försäljning av maskiner och reservdelar för lastbilar, vilket faller under handel och reparation av motorfordon."
+206,J_63,63110,63110,1,"Verksamheten handlar om datalagring och drift, vilket faller under databehandling, hosting och relaterade tjänster."
+207,G_46,47.65,4765,0,Försäljning av leksaker.
+208,K_66,64192,64192,0,Verksamheten omfattar utgivning av elektroniska pengar och drift av uttagsautomater.
+209,N_78,78100,78100,1,"Verksamheten omfattar arbetsförmedlingstjänster och rekrytering, vilket faller under personaluthyrning och rekryteringstjänster."
+210,J_58,58290,58290,1,"Företaget arbetar med licensering och leverans av mjukvaror, vilket faller under utgivning av annan programvara."
+211,N_78,78.20,7820,0,"Verksamheten avser personaluthyrning, vilket faller under ""Personaluthyrning""."
+212,G_46,46.739,46739,0,"Grossisthandel med övriga hushållsvaror, inklusive solcellsprodukter."
+213,G_46,46.390,46390,1,Partihandel med livsmedel och deras råvaror.
+214,C_25,33170,33170,1,"Verksamheten omfattar reparation och underhåll av andra transportmedel, inklusive militära fordon."
+215,C_33,43210,43210,1,"Verksamheten omfattar industriell installation och service, vilket faller under elinstallation."
+216,G_46,46.74,4674,0,"Företaget bedriver import och export av avvattningsrännor, vilket faller under partihandel med diverse övriga maskiner och utrustning."
+217,F_43,42.22,4222,0,Byggnation av kraftledningar och transformatorstationer faller under anläggningsarbeten för el och telekommunikation.
+218,F_43,43.990,43990,0,"Verksamheten omfattar byggnadsställningar och teknisk isolering, vilket faller under specialiserad bygg- och anläggningsverksamhet."
+219,J_62,58290,58290,1,Företaget utvecklar och säljer mjukvara och applikationer.
+220,F_41,41200,41200,1,Byggverksamhet omfattar uppförande av byggnader.
+221,C_33,33120,33120,1,"Företaget bedriver service och underhåll av specialfordon, vilket faller under reparation och underhåll av maskiner och utrustning."
+222,N_82,73200,73200,1,"Verksamheten omfattar marknadsföringsstöd och kundsupport, vilket faller under marknadsundersökning och opinionsundersökning."
+223,D_35,35.14,3514,0,Företaget handlar med el och säljer vidare till elhandelsbolag.
+224,F_42,71110,71110,1,Verksamheten omfattar arkitekt- och tekniktjänster inom bygg och anläggning.
+225,N_78,78.20,7820,0,Uthyrning av arbetskraft.
+226,G_46,46.690,46690,0,Företaget handlar med medicinsk utrustning och artiklar.
+227,G_46,46731,46731,1,"Företaget bedriver marknadsföring av plastprodukter, särskilt plaströr och plaströrsystem, vilket faller under partihandel med VVS-varor."
+228,F_43,41200,41200,1,Byggverksamhet omfattar uppförande av byggnader.
+229,G_47,90040,90040,1,"Verksamheten avser konst och galleriverksamhet, vilket faller under konstnärlig och kulturell verksamhet."
+230,N_78,78200,78200,1,Verksamheten handlar om bemanning och uthyrning av personal.
+231,N_82,68203,68203,1,Förvaltning av fastigheter och anläggningar.
+232,J_62,62020,62020,1,"Företaget levererar IT-system, vilket faller under konsultverksamhet avseende informationsteknik."
+233,M_72,72.11,7211,0,Verksamheten handlar om bioteknisk forskning och utveckling inom läkemedel.
+234,K_66,66.19,6619,0,Verksamheten omfattar finansiell rådgivning och investeringstjänster.
+235,F_41,41.200,41200,1,Byggnadsverksamhet omfattar byggande av bostadshus och andra byggnader.
+236,J_62,62020,62020,1,"Företaget säljer och ger teknisk rådgivning om 3D CAD mjukvara, vilket faller under konsultverksamhet inom informationsteknik."
+237,M_70,69.202,69202,1,Verksamheten omfattar revisionstjänster.
+238,N_78,78.20,7820,0,Bemanningsverksamhet inom bygg faller under personaluthyrning.
+239,F_41,41.200,41200,1,Byggnadsarbete omfattas av uppförande av byggnader.
+240,F_42,71110,71110,1,Verksamheten avser arkitekt- och tekniktjänster inom bygg- och anläggningsbranschen.
+241,C_11,11050,11050,1,Verksamheten är främst inriktad på ölbryggeri och tillverkning av alkoholprodukter.
+242,C_28,46630,46630,1,"Företaget handlar med byggmaskiner, vilket faller under partihandel med gruv-, bygg- och anläggningsmaskiner."
+243,G_46,46.46,4646,0,Försäljning av medicinska och ortopediska varor i specialiserad butik.
+244,M_70,70220,70220,1,Verksamheten handlar om företagsrådgivning och stöd för att öka försäljning och kundrelationer.
+245,G_47,70220,70220,1,Företaget bedriver försäljning och marknadsföringstjänster.
+246,J_62,62010,62010,1,"Företaget tillhandahåller mjukvarutjänster, vilket faller under kategorin dataprogrammering."
+247,M_73,66199,66199,0,"Verksamheten handlar om transaktionsbehandling och marknadsföring av betalningstransaktioner, vilket passar in under andra stödtjänster till finansiella tjänster."
+248,M_73,73111,73111,1,Verksamheten handlar om marknadsföringstjänster.
+249,M_71,71124,71124,1,Konsultverksamhet inom energi och projektledning faller under teknisk konsultverksamhet inom energiområdet.
+250,D_35,35110,35110,1,Verksamheten avser produktion av elektricitet från vindkraft.
+251,G_45,46.690,46690,0,"Grossisthandel med övriga hushållsvaror, inklusive elektronik och tillbehör."
+252,L_68,68.320,68320,1,Fastighetsförvaltning och fastighetstjänster.
+253,R_93,93290,93290,1,"Verksamheten erbjuder nöjes- och rekreationsupplevelser, vilket faller under annan nöjes- och rekreationsverksamhet."
+254,N_78,78200,78200,1,Verksamheten avser bemanningsföretag.
+255,F_43,41200,41200,1,Byggverksamhet omfattar uppförande av byggnader.
+256,G_46,47911,47911,1,Försäljning av möbler via internet.
+257,Q_86,86211,86211,1,"Företaget bedriver läkartjänster, vilket faller under specialistläkarverksamhet inom öppenvård."
+258,F_41,41.20,4120,0,Verksamheten omfattar byggande av bostadshus och andra byggnader.
+259,M_70,70.10,7010,0,"Verksamheten avser tillhandahållande av managementtjänster, vilket faller under ""Verksamheter som utövar förvaltning av holdingbolag""."
+260,F_43,41.200,41200,1,Bygg och anläggningsverksamhet omfattas av uppförande av byggnader.
+261,G_46,46.460,46460,1,"Företaget bedriver distribution och försäljning av medicinsk utrustning och farmaceutiska produkter, vilket passar in under partihandel med medicinska och ortopediska artiklar."
+262,J_62,62020,62020,1,"Verksamheten omfattar försäljning och support av mjukvaror, vilket faller under konsultverksamhet avseende informationsteknik."
+263,M_70,66120,66120,1,"Verksamheten handlar om att förmedla order för investeringar, vilket faller under värdepappers- och fondkommission."
+264,J_62,62.010,62010,1,"Företaget säljer mjukvara och erbjuder IT-relaterade tjänster, vilket faller under dataprogrammering och datakonsultverksamhet."
+265,G_46,46.340,46340,1,Import av vin och alkoholvaror faller under partihandel med drycker.
+266,G_46,73111,73111,1,"Verksamheten handlar om marknadsföring och reklam, vilket faller under reklamverksamhet."
+267,G_46,46.220,46220,1,Verksamheten är grossist inom blomsterbranschen.
+268,M_74,65.12.00,651200,0,"Verksamheten avser försäkring och återförsäkring, vilket faller under kategorin annan livförsäkring."
+269,F_41,41.200,41200,1,Verksamheten är inriktad på allmän entreprenad inom byggbranschen.
+270,J_62,62.02,6202,0,Verksamheten omfattar datakonsulttjänster och IT-support.
+271,K_64,66.19,6619,0,"Verksamheten omfattar finansiella tjänster såsom investeringsrådgivning och företagsrådgivning, vilket passar in under ""Andra stödtjänster till finansiella tjänster utom försäkring och pensionsfondsverksamhet""."
+272,G_47,47641,47641,1,"Försäljning av sport- och fritidsutrustning, inklusive kajaker."
+273,G_46,74.900,74900,1,"Verksamheten omfattar kommersiella stödtjänster, vilket faller under övriga företagstjänster."
+274,J_58,73.11,7311,0,"Verksamheten handlar om marknadsföring och representation, vilket faller under reklamverksamhet."
+275,F_41,41.200,41200,1,"Verksamheten fokuserar på uppförande av bostadsbyggnader och hus, vilket faller under byggande av bostadshus."
+276,F_43,42.99,4299,0,Verksamheten omfattar specialiserad bygg- och anläggningsverksamhet som inte specificeras på annat sätt.
+277,G_46,46.69,4669,0,Återförsäljning av vetenskapliga instrument och utrustning.
+278,N_78,78.30,7830,0,Uthyrning av arbetskraft inom vårdsektorn.
+279,M_71,71110,71110,1,"Företaget bedriver arkitektonisk design, vilket faller under arkitektverksamhet."
+280,J_62,62010,62010,1,"Verksamheten omfattar mjukvaruutveckling och IT-konsultation, vilket faller under kategorin dataprogrammering."
+281,H_49,49410,49410,1,Företaget bedriver godstransport på väg inom Sverige.
+282,F_43,43292,43292,0,Verksamheten omfattar installation och service av hissar och rulltrappor.
+283,F_41,41.20,4120,0,Huvudverksamheten är bygg och renovering.
+284,G_47,47.791,47791,1,"Verksamheten handlar med konst, antikviteter och samlarföremål, vilket faller under detaljhandel med konst och antikviteter."
+285,N_78,62020,62020,1,Verksamheten omfattar konsulttjänster och outsourcingtjänster inom IT.
+286,G_46,46431,46431,1,Verksamheten omfattar grossisthandel av musikaliska tillbehör och audiovisuell utrustning.
+287,K_66,66.19.10,661910,0,Verksamheten omfattar finansiell rådgivning och hantering av finansiella instrument.
+288,J_58,63110,63110,1,"Verksamheten avser produktion och handel av internettjänster, vilket faller under kategorin databehandling, hosting och liknande verksamhet."
+289,M_71,71122,71122,1,"Företaget erbjuder tekniska konsulttjänster inom flygteknik, vilket faller under teknisk konsultverksamhet inom industriteknik."
+290,I_56,55300,55300,1,Verksamheten avser drift av campingplatser.
+291,I_56,56.101,56101,0,Verksamheten avser drift av café.
+292,P_85,70220,70220,1,"Företaget erbjuder konsulttjänster, vilket faller under verksamhetsområdet för konsultverksamhet avseende företags organisation."
+293,J_62,62010,62010,1,Verksamheten avser datorprogrammering och konsultverksamhet inom IT.
+294,G_46,46.90,4690,0,"Verksamheten omfattar import och export av diverse varor, inklusive kosttillskott och kläder, vilket passar in under partihandel med övriga specialiserade varor."
+295,M_70,70100,70100,1,"Filialen bedriver verksamhet inom styrning och ledning av ett utländskt företag, vilket faller under verksamheter för huvudkontor."
+296,N_77,46.69,4669,0,"Verksamheten omfattar import och export av trailers, vilket faller under partihandel med andra maskiner och utrustning."
+297,M_70,46.63,4663,0,Företaget säljer maskiner och utrustning för bygg- och anläggningsverksamhet.
+298,G_46,47.761,47761,1,Försäljning av trädgårdsartiklar i detaljhandeln.
+299,M_70,70220,70220,1,"Verksamheten omfattar ledningsrådgivning, vilket faller under konsultverksamhet avseende företags organisation."
+300,G_47,47.71,4771,0,Försäljning av kläder och läderprodukter i butik.
+301,A_01,01190,01190,0,"Företaget bedriver jordbruk, vilket omfattas av denna kod."
+302,F_43,46630,46630,1,"Uthyrning och försäljning av byggkranar faller under partihandel med gruv-, bygg- och anläggningsmaskiner."
+303,G_46,46341,46341,0,Försäljning av öl och andra alkoholhaltiga drycker.
+304,G_46,62020,62020,1,"Verksamheten handlar om försäljning och utveckling av mjukvara samt kundservice, vilket passar in under konsultverksamhet avseende informationsteknik."
+305,M_72,72190,72190,1,"Verksamheten handlar om forskning och utveckling inom naturvetenskap och teknik, specifikt för lagrings- och distributionssystem för gaser."
+306,G_45,45.111,45111,0,Företaget importerar och säljer bilar samt bilutrustning och reservdelar.
+307,M_73,66.30.10,663010,0,"Verksamheten handlar om marknadsföring av investeringsfonder och diskretionär förvaltning, vilket faller under fondförvaltning."
+308,J_63,62020,62020,1,Verksamheten omfattar teknisk konsultation inom IT och datasäkerhet.
+309,M_70,70220,70220,1,"Verksamheten omfattar konsulttjänster och coachning, vilket faller under företagsrådgivning."
+310,M_69,62.010,62010,1,"Verksamheten omfattar utveckling och försäljning av mjukvara och applikationer, vilket faller under dataprogrammeringstjänster."
+311,G_46,46610,46610,1,"Företaget säljer och servar skogsmaskiner, vilket faller under partihandel med jordbruksmaskiner och -utrustning."
+312,J_62,62020,62020,1,Verksamheten är inriktad på IT-konsulttjänster inom användarupplevelse och design av digitala produkter.
+313,G_46,26.110,26110,1,Tillverkning av elektronikkomponenter och kretsar.
+314,M_70,70220,70220,1,Konsultverksamhet inom IT-management och organisationsoptimering.
+315,G_46,46.690,46690,0,Försäljning och uthyrning av maskiner för livsmedelsindustrin faller under partihandel med övriga maskiner och utrustning.
+316,M_70,73200,73200,1,"Företaget erbjuder supporttjänster för marknadsföring, vilket faller under marknadsundersökning och opinionsundersökning."
+317,J_62,62020,62020,1,Verksamheten avser it-konsulttjänster.
+318,M_73,73111,73111,1,"Verksamheten handlar om marknadskommunikation, vilket faller under reklamverksamhet."
+319,S_96,9602,9602,0,Verksamheten omfattar skönhetsbehandlingar och hårvård.
+320,G_46,46.90,4690,0,"Företaget säljer specialiserade tekniska lösningar, vilket passar in under ""Partihandel med övriga hushållsvaror""."
+321,M_72,72.19,7219,0,Verksamheten avser forskning och utveckling inom bioteknik.
+322,G_47,47.591,47591,1,Försäljning av möbler och inredningar.
+323,M_70,71.20,7120,0,Verksamheten handlar om teknisk konsultverksamhet inom brand- och explosionssäkerhet samt riskhantering.
+324,J_62,62010,62010,1,Utveckling av affärs- och hushållsmjukvara faller under kategorin dataprogrammering.
+325,F_43,43221,43221,1,Verksamheten omfattar installation av luftkonditionerings- och värmesystem.
+326,G_46,47.59,4759,0,Försäljning av kökssnickerier faller under specialiserad butikshandel med möbler och inredning.
+327,F_43,43221,43221,1,Verksamheten omfattar installation av ventilationssystem.
+328,F_41,41200,41200,1,Byggande av bostadshus och andra byggnader.
+329,F_42,42110,42110,1,Verksamheten fokuserar på konstruktion och underhåll av vägar och broar.
+330,G_46,46.630,46630,1,Företaget bedriver grossisthandel med reservdelar och förbrukningsvaror för maskiner inom gruv- och anläggningsindustrin.
+331,M_69,69.101,69101,1,Verksamheten avser juridiska rådgivningstjänster.
+332,N_81,81.100,81100,1,Fastighetsskötsel och städning faller under lokalvård och fastighetsservice.
+333,H_49,49.320,49320,1,"Verksamheten avser taxitrafik, vilket faller under persontransport med taxi."
+334,M_71,41.10,4110,0,Projektledningstjänster vid större byggprojekt faller under byggande av hus.
+335,G_46,46.450,46450,1,Grossisthandel med parfym och kosmetika.
+336,M_71,71122,71122,1,"Konsultverksamhet inom teknikområden som tunnel-, stål-, fiber-, telekom- och IT-industrin."
+337,M_71,71124,71124,1,Verksamheten omfattar teknisk konsultverksamhet inom transportinfrastruktur och järnvägssystem.
+338,G_46,46492,46492,1,Försäljning av barnrelaterade produkter via byråer och distribution.
+339,L_68,68203,68203,1,Fastighetsförvaltning av egna eller arrenderade bostäder.
+340,Q_86,86211,86211,1,Konsulttjänster inom allmänmedicin faller under verksamhet för läkare inom specialistläkarverksamhet.
+341,N_78,78.20,7820,0,Bemanningstjänster inom plåtslageri och takläggning.
+342,J_62,62.010,62010,1,"Verksamheten omfattar planering, marknadsföring och försäljning av programvara, vilket faller under dataprogrammering."
+343,J_62,58290,58290,1,"Företaget sysslar med produktion och försäljning av digitala publiceringslösningar, vilket faller under annan programvaruutgivning."
+344,M_70,70.100,70100,1,"Verksamheten handlar om att tillhandahålla koncerninterna tjänster, vilket faller under ledning av företag."
+345,G_46,46420,46420,1,"Partihandel med kläder och skodon, inklusive sport- och modeartiklar."
+346,H_52,52.10,5210,0,Verksamheten avser logistik och lagerverksamhet.
+347,F_42,43999,43999,1,"Företaget arbetar med vattentätning, renovering och rivningsarbeten, vilket faller under diverse specialiserade bygg- och anläggningsarbeten."
+348,H_52,49410,49410,1,"Verksamheten omfattar budbil och godsvarutransport, vilket faller under vägtransport av gods."
+349,S_96,96021,96021,1,Frisörverksamhet är den primära tjänsten i beskrivningen.
+350,F_43,43341,43341,1,Målningsverksamhet klassificeras under byggnadsmålning.
+351,F_43,43320,43320,1,Snickeri och byggnadsarbeten faller under byggnadssnickeriarbeten.
+352,C_25,43.99,4399,0,"Verksamheten omfattar byggnadsverksamhet och reparationer, vilket passar in under övriga specialiserade bygg- och anläggningsarbeten."
+353,L_68,68203,68203,1,Förvaltning av bostadsrättsföreningar och liknande fastigheter.
+354,D_35,02101,02101,1,Bolaget bedriver skogsbruk på egen mark.
+355,J_58,72190,72190,1,Bolaget bedriver forskning och utveckling av effektivitetshöjande system och tjänster.
+356,M_69,70220,70220,1,"Konsultverksamhet inom ekonomi faller under ""Konsultverksamhet avseende företags organisation""."
+357,L_68,68201,68201,1,"Företaget är ett socialt bostadsföretag som tillhandahåller bostäder, vilket faller under uthyrning och förvaltning av egna eller arrenderade bostäder."
+358,L_68,68203,68203,1,Fastighetsförvaltning.
+359,H_52,52220,52220,1,Verksamheten omfattar anläggning och underhåll av kanaler för sjöfart.
+360,M_70,41.200,41200,1,Verksamheten omfattar byggverksamhet och utveckling av bostäder och kommersiella lokaler.
+361,L_68,68203,68203,1,Bolaget äger och förvaltar fastigheter.
+362,L_68,68203,68203,1,Förvaltning av fastigheter med bostäder.
+363,L_68,68203,68203,1,Förvaltning av fastigheter.
+364,K_66,58130,58130,0,Publicistisk verksamhet faller under utgivning av tidskrifter.
+365,L_68,68203,68203,1,Förvaltning av fastigheter.
+366,L_68,68203,68203,1,"Uthyrning och förvaltning av egna eller arrenderade, andra lokaler."
+367,L_68,68203,68203,1,Uthyrning av lokaler för butiks- och kontorsändamål.
+368,L_68,68203,68203,1,"Uthyrning och förvaltning av egna eller arrenderade, andra lokaler."
+369,L_68,25.61,2561,0,Tillverkning av metallvaror är den huvudsakliga verksamheten.
+370,M_69,69.101,69101,1,Verksamheten avser advokatbyråtjänster.
+371,R_90,90.040,90040,1,Verksamheten handlar om att arrangera konserter och kulturevenemang.
+372,L_68,68201,68201,1,Bolaget ägnar sig åt ägande och förvaltning av fastigheter.
+373,K_64,18120,18120,0,"Bolaget bedriver grafisk verksamhet, vilket faller under tryckning av böcker och övriga trycksaker."
+374,G_47,47.710,47710,0,Detaljhandel med kläder.
+375,A_02,23320,23320,1,"Verksamheten omfattar tegelbruksrörelse, vilket faller under tillverkning av tegel."
+376,L_68,68320,68320,1,Fastighetsförvaltning är den huvudsakliga verksamheten.
+377,L_68,68203,68203,1,Förvaltning av fastigheter är den mest framträdande verksamheten i beskrivningen.
+378,L_68,68203,68203,1,"Uthyrning och förvaltning av egna eller arrenderade, andra lokaler."
+379,L_68,68203,68203,1,"Uthyrning och förvaltning av egna eller arrenderade, andra lokaler."
+380,F_43,68203,68203,1,"Företaget äger och förvaltar fastigheter, vilket är kärnverksamheten."
+381,A_01,68203,68203,1,Förvaltning av fastigheter med syfte att främja naturintresse och friluftsliv.
+382,G_47,46741,46741,1,"Bolaget bedriver järnhandelsrörelse i parti, vilket motsvarar partihandel med järnhandelsvaror."
+383,J_61,61.100,61100,1,Företaget tillhandahåller telekommunikationstjänster genom att upplåta optofibrer och transmissionskapacitet.
+384,M_73,73111,73111,1,"Företaget är verksamt inom reklam och tillverkning av skyltar, vilket faller under reklamverksamhet."
+385,M_70,70220,70220,1,Konsultverksamhet inom personal och ekonomiområdet.
+386,M_69,70220,70220,1,Konsultverksamhet inom ekonomisk och juridisk rådgivning.
+387,M_72,25.110,25110,1,Bolaget bedriver industriell verksamhet inom metall och verkstadsbranschen.
+388,G_46,68.320,68320,1,"Bolaget bedriver fastighetsförvaltning, vilket är kärnverksamheten."
+389,L_68,70220,70220,1,Konsultverksamhet inom företagsorganisation.
+390,I_56,68203,68203,1,Bolaget äger och förvaltar fast egendom.
+391,M_71,71124,71124,1,Konsultverksamhet inom kraftindustrin.
+392,A_02,0210,0210,0,"Verksamheten omfattar skogsbruk, vilket är mest relevant enligt beskrivningen."
+393,L_68,68203,68203,1,Bolaget äger och förvaltar fastigheter.
+394,M_70,64202,64202,1,Bolaget är ett holdingbolag som äger och förvaltar dotterbolag.
+395,J_58,58130,58130,0,Utgivning av tidningar.
+396,C_25,25730,25730,1,"Företaget tillverkar och säljer verktyg för stansning, vilket faller under tillverkning av verktyg."
+397,M_70,47.73,4773,0,"Bolaget bedriver handel med hälsokostprodukter och apoteksvaror, vilket passar in under detaljhandel med apoteksvaror."
+398,L_68,68201,68201,1,Bolaget äger och förvaltar fastigheter.
+399,G_46,68203,68203,1,Bolaget ägnar sig åt ägande och förvaltning av fastigheter.
+400,L_68,68203,68203,1,"Uthyrning av egna eller arrenderade, andra lokaler och bostäder."
+401,L_68,68203,68203,1,"Uthyrning och förvaltning av egna eller arrenderade, andra lokaler."
+402,K_64,58.110,58110,1,Verksamheten avser främst bokförlagsrörelse.
+403,K_64,64922,64922,0,Verksamheten omfattar pantlåneverksamhet och annan finansiell verksamhet som inte kräver tillstånd enligt bank- och finansieringslagar.
+404,C_28,25620,25620,1,Verksamheten omfattar främst mekanisk verkstad.
+405,K_64,46410,46410,1,"Bolaget bedriver handel med textilier, vilket faller under partihandel med textilier."
+406,L_68,68201,68201,1,Bolaget äger och förvaltar fastigheter.
+407,L_68,46.420,46420,1,"Företaget bedriver försäljning av arbetskläder och skyddsutrustning, vilket faller under partihandel med kläder och skodon."
+408,L_68,68203,68203,1,Förvaltning av fast och lös egendom.
+409,L_68,68203,68203,1,"Uthyrning och förvaltning av egna eller arrenderade, andra lokaler."
+410,L_68,46660,46660,1,"Företaget handlar med och leasar verkstads- och kontorsmaskiner, vilket passar in under partihandel med andra kontorsmaskiner och kontorsutrustning."
+411,I_55,68201,68201,1,Bolaget förvaltar och hyr ut fastigheter inom Motala kommun.
+412,F_43,41.200,41200,1,Verksamheten omfattar entreprenadrörelse inom byggbranschen.
+413,C_25,68203,68203,1,Fastighetsförvaltning är den huvudsakliga verksamheten.
+414,M_70,68.100,68100,1,"Bolaget bedriver handel med fast egendom, vilket är fastighetsförvaltning."
+415,M_74,56100,56100,1,Huvudverksamheten är restaurangverksamhet.
+416,L_68,68100,68100,1,"Bolaget handlar med fastigheter, vilket omfattas av fastighetsförvaltning och handel."
+417,M_70,69.201,69201,1,Verksamheten omfattar revisions- och bokföringstjänster.
+418,K_64,28.99,2899,0,Tillverkning av diverse övriga maskiner för verkstadsteknisk industri.
+419,L_68,68203,68203,1,Fastighetsförvaltning av egna eller arrenderade bostäder.
+420,I_56,68203,68203,1,"Uthyrning och förvaltning av egna eller arrenderade, andra lokaler."
+421,A_01,94.12,9412,0,"Verksamheten främjar intressen för medlemmar i en avelsförening, vilket passar in under verksamhet för intresseorganisationer."
+422,C_18,18120,18120,0,"Företaget bedriver tryckeriverksamhet, vilket faller under kategorin för tryckning."
+423,L_68,68100,68100,1,"Bolaget handlar med fastigheter, vilket faller under fastighetsförvaltning."
+424,M_70,69201,69201,1,Företaget bedriver redovisningsverksamhet.
+425,G_47,47112,47112,1,"Företaget bedriver detaljhandel med dagligvaror, vilket är typiskt för livsmedelsbutiker."
+426,M_70,71121,71121,1,Projektering och besiktning av idrottsplatser och fotbollsplaner faller under teknisk konsultverksamhet inom bygg- och anläggningsteknik.
+427,C_10,45201,45201,1,Företaget bedriver service av motorfordon.
+428,L_68,68203,68203,1,"Bolaget äger och förvaltar fastigheter, vilket faller under uthyrning och förvaltning av egna eller arrenderade, andra lokaler."
+429,L_68,68320,68320,1,Fastighetsförvaltning omfattas av denna kod.
+430,L_68,68201,68201,1,Bolaget äger och förvaltar fast egendom.
+431,K_64,46761,46761,1,Partihandel med alkoholhaltiga drycker.
+432,H_52,49410,49410,1,"Verksamheten omfattar lossning, lastning och transportarbete, vilket faller under vägtransport av gods."
+433,F_41,62010,62010,1,Utveckling och publicering av IT-anpassade verktyg faller under programvaruproduktion.
+434,L_68,68203,68203,1,Förvaltning av fastigheter.
+435,G_47,32120,32120,1,Företaget bedriver verksamhet inom guldsmedsarbete och urmakeri.
+436,C_10,10710,10710,1,"Företaget bedriver bageriverksamhet, vilket faller under SNI-koden för tillverkning av bageriprodukter."
+437,L_68,16231,16231,1,Verksamheten omfattar snickeri och trävaruhandel.
+438,L_68,47111,47111,1,"Företaget driver handelsrörelse inom livsmedelsbranschen, vilket är mest relevant."
+439,G_47,46741,46741,1,"Företaget bedriver järnhandelsrörelse, vilket faller under partihandel med järnhandelsvaror."
+440,A_01,01199,01199,1,Verksamheten omfattar allmänt lantbruk utan specifik gröda eller djur.
+441,D_35,35110,35110,1,Produktion av elektricitet från vind- och vattenkraft.
+442,G_47,32.300,32300,1,"Tillverkning och försäljning av sport- och fritidsutrustning, inklusive fiskeredskap."
+443,G_47,47.301,47301,0,"Företaget driver en bensinstation, vilket faller under detaljhandel med drivmedel."
+444,A_01,68.100,68100,1,"Bolaget sysslar med köp, förvaltning och försäljning av fastigheter."
+445,M_70,71124,71124,1,Konsultverksamhet inom vindkraft faller under teknisk konsultverksamhet inom energiområdet.
+446,A_01,70220,70220,1,"Bolaget bedriver management- och marknadskonsultverksamhet, vilket är mest relevant."
+447,M_70,56100,56100,1,Verksamheten avser att driva en restaurang.
+448,G_46,46901,46901,0,Handel med båtar och fartyg.
+449,L_68,68203,68203,1,Bolaget förvaltar och säljer fastigheter.
+450,M_69,69201,69201,1,Företaget erbjuder redovisningstjänster och skatterådgivning.
+451,I_56,56100,56100,1,Bolaget bedriver restaurangverksamhet.
+452,F_43,43210,43210,1,"Verksamheten omfattar elinstallationer, vilket faller under denna SNI-kod."
+453,A_01,68203,68203,1,Bolaget äger och förvaltar fastigheter.
+454,L_68,68203,68203,1,Fastighetsförvaltning av bostadsrättsföreningar.
+455,G_47,68203,68203,1,Förvaltning av fastigheter.
+456,N_77,79120,79120,1,"Verksamheten omfattar turistbyråverksamhet och främjande av turism, vilket faller under resebyråverksamhet."
+457,G_47,47.610,47610,1,Försäljning av böcker i detaljhandeln.
+458,G_47,32120,32120,1,Tillverkning av smycken och liknande artiklar av ädla metaller.
+459,A_02,35110,35110,1,"Bolaget bedriver energiproduktion, vilket faller under elproduktion."
+460,G_47,47.721,47721,1,Företaget bedriver detaljhandel med skor.
+461,A_02,68203,68203,1,Bolaget äger och förvaltar fastigheter.
+462,K_64,70220,70220,1,Konsultverksamhet inom restaurang och hotellbranschen är mest framträdande.
+463,L_68,74101,74101,1,"Konsultverksamhet inom textilier, inredning, möbler och mattor."
+464,A_02,02101,02101,1,"Företaget bedriver skogsbruk, vilket faller under skogsförvaltning och skogsbruk."
+465,G_46,46.490,46490,0,Handel med läderprodukter.
+466,G_47,47.111,47111,1,"Företaget bedriver detaljhandel med dagligvaror, vilket passar in under livsmedelsbutiker."
+467,G_47,47521,47521,1,"Bolaget bedriver färghandel, vilket faller under detaljhandel med färger."
+468,M_71,62.020,62020,1,"Företaget bedriver konsultverksamhet inom IT-säkerhet, vilket faller under datakonsultverksamhet."
+469,G_46,46.160,46160,1,Företaget bedriver handels- och agenturverksamhet med fokus på väskor.
+470,L_68,68203,68203,1,Bolaget äger och förvaltar fastigheter.
+471,G_47,32120,32120,1,Tillverkning och försäljning av guldsmedsvaror faller under kategorin för tillverkning av smycken och liknande artiklar.
+472,S_94,70.220,70220,1,Bolaget erbjuder konsulttjänster inom administration och rådgivning.
+473,H_49,49410,49410,1,"Bolaget bedriver yrkesmässig trafik för godsbefordran, vilket faller under vägtransport av gods."
+474,K_64,64202,64202,1,"Bolaget äger och förvaltar aktier, vilket är kärnverksamheten."
+475,L_68,68201,68201,1,Bolaget ägnar sig åt ägande och förvaltning av fast egendom.
+476,J_58,58142,58142,0,Utgivning av tidskrifter inom arkitektur och samhällsbyggnad.
+477,L_68,68203,68203,1,"Bolaget äger och förvaltar fastigheter, vilket faller under fastighetsförvaltning."
+478,M_74,74102,74102,1,Grafisk formgivning faller under specialiserad designverksamhet.
+479,G_46,46.740,46740,0,Handel med metallvaror och varor för VVS-industrin.
+480,M_70,94112,94112,1,"Verksamheten omfattar tjänster för branschorganisationer, vilket passar in under ""Intressebevakning inom branschorganisationer""."
+481,F_43,43342,43342,1,Verksamheten omfattar glasmästeri och arbete med byggnadsglas.
+482,I_56,56100,56100,1,Verksamheten avser drift av restaurang.
+483,G_46,46460,46460,1,Partihandel med medicinska och ortopediska artiklar.
+484,G_46,46.69,4669,0,"Företaget handlar med diverse mätinstrument och tillbehör, vilket passar in under partihandel med övriga insatsvaror."
+485,M_69,69102,69102,1,"Bolaget erbjuder juridisk rådgivning, vilket faller under advokatbyråverksamhet."
+486,G_47,47.721,47721,1,Företaget bedriver handel med skor.
+487,Q_88,88.999,88999,0,"Verksamheten handlar om sociala stödinsatser för missbrukare, vilket faller under övriga öppna sociala insatser."
+488,L_68,68203,68203,1,Bolaget bedriver fastighetsförvaltning.
+489,K_64,68203,68203,1,Förvaltning och uthyrning av fastigheter.
+490,M_70,64991,64991,1,"Bolaget bedriver investeringsverksamhet med inriktning på riskkapital, vilket passar in under verksamheter inom riskkapitalbolag."
+491,M_74,74.300,74300,1,"Företaget erbjuder översättningstjänster, vilket faller under SNI-koden för översättnings- och tolkverksamhet."
+492,L_68,68203,68203,1,"Bolaget äger och förvaltar fast egendom, särskilt hotell."
+493,P_85,85530,85530,1,"Trafikskola och trafikutbildning faller under kategorin ""Trafik- och körkortsutbildning""."
+494,N_81,81222,81222,1,"Verksamheten omfattar sotning och ventilationskontroller, vilket faller under rengöring av byggnader."
+495,L_68,68203,68203,1,Förvaltning av bostadsfastigheter.
+496,L_68,68203,68203,1,Förvaltning av fastigheter.
+497,M_70,66120,66120,1,Handel med värdepapper faller under värdepappershandel och fondkommission.
+498,L_68,68100,68100,1,Bolaget handlar med och förvaltar fastigheter.
+499,F_43,41.200,41200,1,Byggnads- och renoveringsverksamhet faller under byggande av bostadshus och andra byggnader.
+500,F_43,41.200,41200,1,"Bolaget bedriver nybyggnation av fastigheter, vilket är centralt för denna SNI-kod."

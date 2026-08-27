@@ -1,0 +1,101 @@
+row_id,registry_code,model_code_raw,model_code,is_valid_sni,explanation
+1,A_01,01500,01500,1,Kombinerad verksamhet av jordbruk och husdjursskötsel klassificeras som blandat jordbruk.
+2,A_02,70220,70220,1,Konsultverksamhet inom företagsledning klassificeras som konsultverksamhet avseende företags organisation.
+3,L_68,43320,43320,1,"Snickeri, målning och monteringsarbeten klassificeras som byggnadssnickeriarbeten."
+4,F_43,41200,41200,1,Byggnadsverksamhet klassificeras som byggande av bostadshus och andra byggnader.
+5,A_01,01490,01490,0,Djuruppfödning inom lantbruk klassificeras som annan djurhållning.
+6,K_64,64190,64190,1,"Verksamheten omfattar traditionell bankrörelse inklusive betalningstjänster, kreditgivning och värdepappershantering, vilket faller under andra monetära finansinstitut."
+7,K_64,64190,64190,1,"Verksamheten omfattar traditionell bankrörelse inklusive betalningstjänster, kreditgivning och värdepappershantering, vilket faller under andra monetära finansinstitut."
+8,K_64,64190,64190,1,"Verksamheten omfattar traditionell bankrörelse inklusive betalningstjänster, kreditgivning och värdepappershantering, vilket faller under andra monetära finansinstitut."
+9,K_64,64190,64190,1,"Verksamheten omfattar traditionell bankrörelse inklusive betalningstjänster, kreditgivning och värdepappershantering."
+10,M_71,71122,71122,1,Teknisk rådgivning och skeppsklassificering klassificeras som teknisk konsultverksamhet inom sjöfart.
+11,G_46,46410,46410,1,Försäljning av dragkedjor och fästanordningar klassificeras som partihandel med textilier.
+12,P_85,85591,85591,1,Språkutbildning klassificeras som diverse övrig utbildning.
+13,M_71,71200,71200,1,Teknisk provning och rådgivning inom marin säkerhet klassificeras som teknisk provning och analys.
+14,P_85,85599,85599,1,Utbildning och utvecklingstjänster för biltillverkare och bilåterförsäljare klassificeras som diverse övrig utbildning.
+15,G_46,47650,47650,1,Försäljning av leksaker och spel klassificeras som specialiserad butikshandel med spel och leksaker.
+16,M_70,46521,46521,1,Försäljning av elektriska komponenter klassificeras som partihandel med elektronikkomponenter.
+17,M_70,66190,66190,1,"Verksamheten omfattar finansiell rådgivning och tjänster relaterade till företagsstrategi, kapitalstruktur och finansiella instrument, vilket klassificeras som andra stödtjänster till finansiella tjänster."
+18,K_66,63110,63110,1,"Utförande av elektroniska informationstjänster klassificeras som databehandling, hosting och relaterade tjänster."
+19,G_46,46460,46460,1,Handel med läkemedel och medicinska tillbehör klassificeras som partihandel med farmaceutiska och medicinska varor.
+20,G_46,46742,46742,1,Försäljning av VVS-material klassificeras som partihandel med VVS-varor.
+21,L_68,68201,68201,1,Förvaltning och uthyrning av fastigheter klassificeras som uthyrning och förvaltning av egna eller arrenderade bostäder.
+22,K_64,66190,66190,1,"Verksamheten omfattar investerings- och finansiell rådgivning samt konsulttjänster, vilket faller under andra stödtjänster till finansiella tjänster utom försäkring och pensionsfondsverksamhet."
+23,G_46,62020,62020,1,Försäljning och support av datormjukvara klassificeras som datakonsultverksamhet.
+24,F_42,42120,42120,1,Spårbundet arbete och mätningar för järnväg klassificeras som byggande av järnvägar och tunnelbanor.
+25,L_68,68201,68201,1,Uthyrning av fastigheter klassificeras som uthyrning och förvaltning av egna eller arrenderade bostäder.
+26,G_46,46711,46711,0,Handel med industrikemikalier och andra industriprodukter som fett och oljeprodukter klassificeras som partihandel med bränslen.
+27,G_46,46901,46901,0,Handel med vapen och ammunition klassificeras som partihandel med diverse övriga produkter.
+28,C_28,28990,28990,1,Tillverkning och försäljning av specialiserad utrustning för olika industrier klassificeras som tillverkning av övriga specialmaskiner.
+29,M_71,62010,62010,1,Tjänster inom datorhjälpande konstruktion och teknik klassificeras som dataprogrammeringstjänster.
+30,N_77,46699,46699,1,Försäljning och uthyrning av metallcontainrar och tillbehör klassificeras som partihandel med diverse övriga maskiner och utrustning.
+31,L_68,68203,68203,1,Förvaltning och utveckling av fastigheter klassificeras som förvaltning av egna eller arrenderade fastigheter.
+32,J_58,47919,47919,1,Försäljning av etableringspaket och böcker kan klassificeras som postorderhandel och detaljhandel på internet med övriga varor.
+33,K_66,66190,66190,1,Marknadsföring av aktieanalys och aktiehandelstjänster klassificeras som andra stödtjänster till finansiella tjänster.
+34,G_46,45310,45310,1,Försäljning av bildelar såsom audiosystem klassificeras som detaljhandel med delar och tillbehör till motorfordon.
+35,I_55,71121,71121,1,"Teknisk konsultverksamhet inom olje-, gas- och petrokemisk industri klassificeras som teknisk konsultverksamhet inom bygg- och anläggningsteknik."
+36,G_46,46520,46520,0,Försäljning av elektroniska komponenter till industriella kunder klassificeras som partihandel med elektronikkomponenter och telekommunikationsutrustning.
+37,G_46,47750,47750,1,Försäljning av hårvårdsprodukter klassificeras som specialiserad butikshandel med kosmetika och hygienartiklar.
+38,L_68,68201,68201,1,Uthyrning av fastigheter klassificeras som uthyrning och förvaltning av egna eller arrenderade bostäder.
+39,G_46,46460,46460,1,Handel och konsultverksamhet med medicinsk utrustning klassificeras som partihandel med medicinsk utrustning.
+40,G_46,46620,46620,1,Partihandel med verktyg och andra maskiner och utrustning.
+41,H_49,49410,49410,1,"Verksamheten omfattar vägtransport och godstrafik, vilket klassificeras som vägtransport av gods."
+42,G_46,46760,46760,0,"Grosshandel med sten, mineraler och smyckesvaror klassificeras som partihandel med andra insatsvaror."
+43,N_78,71121,71121,1,Byggledning och konsultverksamhet inom teknik och elektronik klassificeras som teknisk konsultverksamhet inom bygg- och anläggningsteknik.
+44,F_41,43320,43320,1,"Verksamheten omfattar byggnadssnickeriarbeten och målning, vilket klassificeras som byggnadssnickeriarbeten."
+45,G_45,46180,46180,1,Affärsförmedling inom fordonssektorn klassificeras som agenturhandel med specialiserade produkter.
+46,G_46,46731,46731,1,Verksamheten omfattar grossisthandel med trävaror och träprodukter.
+47,G_46,46460,46460,1,Försäljning och distribution av medicinsk utrustning klassificeras som partihandel med medicinsk utrustning och apoteksvaror.
+48,M_72,72110,72110,1,Forskning och utveckling inom bioteknik omfattar naturvetenskaplig forskning relaterad till livsmedel.
+49,G_46,46610,46610,1,Försäljning och marknadsföring av jord- och skogsbruksmaskiner klassificeras som partihandel med jordbruksmaskiner och -utrustning.
+50,J_62,63110,63110,1,"Verksamheten omfattar hosting och drift av servrar, vilket klassificeras som databehandling, hosting och relaterade tjänster."
+51,M_69,69201,69201,1,"Verksamheten omfattar redovisning, bokslut, årsredovisningar, skattekonsultationer och revision, vilket klassificeras som redovisning och bokföring."
+52,C_26,26510,26510,1,"Tillverkning och försäljning av mätteknisk apparatur klassificeras som tillverkning av instrument och apparater för mätning, provning och navigering."
+53,K_66,64920,64920,1,Utlåningsverksamhet till privatpersoner klassificeras som annan kreditgivning.
+54,G_47,74201,74201,1,Kombination av fotografitjänster och försäljning faller under fotografisk verksamhet.
+55,R_90,90010,90010,1,Konsertverksamhet och musikproduktion klassificeras som artistisk verksamhet.
+56,J_62,62020,62020,1,IT-service klassificeras som datakonsultverksamhet.
+57,M_74,46140,46140,0,"Försäljning och marknadsföring av tjänster inom legotillverkning klassificeras som agenturhandel med industrimaskiner, utrustning och verktyg."
+58,K_66,66120,66120,1,"Verksamheten omfattar mottagning och vidarebefordran av order samt investeringsrådgivning, vilket klassificeras som värdepappers- och varumäklare."
+59,J_62,62010,62010,1,Utveckling och formgivning av webbsidor klassificeras som dataprogrammering.
+60,N_82,85599,85599,1,Utbildning och konferensverksamhet klassificeras som diverse övrig utbildning.
+61,F_41,71121,71121,1,Konsultverksamhet inom projektledning och design för bygg- och gruvprojekt klassificeras som teknisk konsultverksamhet inom bygg- och anläggningsteknik.
+62,M_70,71124,71124,1,Teknisk rådgivning och projektledning inom VVS och bygg klassificeras som teknisk konsultverksamhet inom bygg- och anläggningsteknik.
+63,R_90,90020,90020,1,"Verksamheten omfattar arrangemang av kulturevenemang och föreläsningar, vilket faller under stödverksamhet för artistisk verksamhet."
+64,P_85,85593,85593,1,Kursverksamhet inom medicinprogram klassificeras som annan utbildning.
+65,D_35,35110,35110,1,Drift av vindkraftverk klassificeras som produktion av elektricitet.
+66,S_96,47911,47911,1,Försäljning och marknadsföring av friskhetsprodukter och hälsovårdsrelaterade produkter klassificeras som postorderhandel och detaljhandel på Internet med brett sortiment.
+67,G_46,46900,46900,1,"Verksamheten omfattar en bred grossist- och detaljhandel med olika varuslag, vilket klassificeras som övrig partihandel."
+68,C_18,18130,18130,1,Hantering av trycksaksproduktion klassificeras som prepress- och tryckrelaterade tjänster.
+69,G_46,46620,46620,1,Försäljning av maskiner och utrustning för metall- och plastindustrin klassificeras som partihandel med verktygsmaskiner.
+70,M_74,74300,74300,1,Översättningsbyråverksamhet klassificeras som översättnings- och tolkverksamhet.
+71,K_66,82110,82110,1,Administrativa stödtjänster och marknadsföring klassificeras som kontorstjänster och andra administrativa tjänster.
+72,M_74,70220,70220,1,"Verksamheten omfattar affärsutveckling och marknadsföring, vilket klassificeras som konsultverksamhet avseende företags organisation."
+73,L_68,68203,68203,1,Uthyrning av konstateljéer och studios klassificeras som uthyrning av egna eller arrenderade lokaler.
+74,M_72,72110,72110,1,Forskning och utveckling inom bioteknik och medicin klassificeras som bioteknisk forskning och utveckling.
+75,K_64,66300,66300,0,Investeringsverksamhet klassificeras som förvaltning av fonder.
+76,M_70,70220,70220,1,Verksamheten omfattar konsulttjänster inom varumärkesutveckling och marknadsföring.
+77,K_66,66300,66300,0,Investeringsförvaltning klassificeras som förvaltning av fonder.
+78,G_46,47410,47410,1,Återförsäljning av programvaror klassificeras som specialiserad butikshandel med datorer och programvara.
+79,L_68,55101,55101,1,"Verksamheten omfattar hotell och liknande logiverksamhet, vilket är den mest framträdande delen av beskrivningen."
+80,G_46,47770,47770,0,Försäljning av smycken klassificeras som specialiserad butikshandel med guldsmedsvaror och smycken.
+81,G_46,47641,47641,1,Försäljning av sportartiklar och sportutrustning klassificeras som specialiserad butikshandel med sport- och fritidsartiklar.
+82,K_64,64190,64190,1,"Verksamheten omfattar traditionell bankrörelse inklusive betalningstjänster, kreditgivning och värdepappershantering."
+83,K_66,64190,64190,1,"Verksamheten omfattar bankrörelse och finansiell rådgivning, vilket faller under andra monetära finansinstitut."
+84,K_64,64190,64190,1,Bankverksamhet inklusive bolags- och fastighetsfinansiering faller under andra monetära finansinstitut.
+85,G_46,30120,30120,1,Tillverkning och försäljning av båtar och marina motorer klassificeras som byggande av fritidsbåtar.
+86,J_62,62010,62010,1,"Verksamheten omfattar breda IT-tjänster inklusive programmering, systemering och konsultverksamhet, vilket klassificeras som dataprogrammering."
+87,G_46,10860,10860,1,Produktion av kosttillskott och vitaminer klassificeras som tillverkning av homogeniserade livsmedelsprodukter och dietmat.
+88,Q_86,86211,86211,1,Verksamheten avser allmänläkarverksamhet på mottagning.
+89,H_52,52290,52290,1,"Verksamheten omfattar stödverksamhet till transport, inklusive lagerhållning och tullhantering."
+90,F_42,37000,37000,1,Verksamheten omfattar avloppsrening och hantering av avfallsbränslen och rökgaser.
+91,G_45,46180,46180,1,Agenturhandel med specialiserade produkter inom biltillbehörsbranschen.
+92,F_41,41200,41200,1,Byggentreprenad och anläggningsverksamhet omfattar byggande av bostadshus och andra byggnader.
+93,G_46,46460,46460,1,Handel med medicinska instrument och apparater klassificeras som partihandel med medicinska och ortopediska artiklar.
+94,K_64,66120,66120,1,"Verksamheten omfattar värdepappersmäkleri och finansiell rådgivning, vilket klassificeras som värdepappers- och valutahandel."
+95,G_46,47750,47750,1,"Försäljning av kläder, inklusive underkläder, klassificeras som specialiserad butikshandel med kläder."
+96,G_46,46310,46310,1,Försäljning av potatisprodukter klassificeras som partihandel med frukt och grönsaker.
+97,I_56,56100,56100,1,Restaurangverksamhet och catering är den mest framträdande delen av verksamheten och klassificeras som restaurangverksamhet.
+98,G_46,46180,46180,1,Försäljning och marknadsföring av specialiserade produkter som räls klassificeras som agenturhandel med specialiserade produkter.
+99,J_62,62020,62020,1,Konsultverksamhet inom IT och försäljning av datatillbehör klassificeras som datakonsultverksamhet.
+100,F_42,41200,41200,1,Entreprenadarbete inom byggbranschen klassificeras som byggande av bostadshus och andra byggnader.

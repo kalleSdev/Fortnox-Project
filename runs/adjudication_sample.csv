@@ -1,0 +1,41 @@
+row_id,registry_code,model_code,verdict,reasoning_sv
+2,A_02,7022,correct,GPT gav en bättre klassificering för företagsrådgivning.
+3,L_68,43320,correct,"GPT klassificerade snickeri och måleri korrekt som byggverksamhet, inte fastighetsverksamhet."
+4,F_43,4120,acceptable,GPT valde en rimlig kod för byggande men beskrivningen är vag och kunde även passa i F_43.
+14,G_46,4765,acceptable,GPT valde detaljhandel men beskrivningen är oklar och skulle också kunna innebära partihandel.
+15,M_70,4652,correct,GPT klassificerade försäljning av elektroniska komponenter korrekt som partihandel.
+16,M_70,66190,correct,GPT träffade rätt med en finansrelaterad kod för rådgivning inom M&A och investeringar.
+17,K_66,6311,correct,"GPT identifierade verksamheten som IT-tjänst (elektronisk information), inte finansverksamhet."
+21,K_64,66199,correct,GPT valde en bred finansklassificering som stämmer väl med investerings- och rådgivningstjänster.
+22,G_46,6201,acceptable,"GPT valde IT-konsulttjänster vilket kan vara relevant, men försäljning antyder även partihandel."
+28,M_71,62010,correct,GPT klassificerade korrekt som IT-baserade tekniska konsulttjänster (CAD/CAE).
+29,N_77,46690,correct,"GPT träffade rätt med partihandel av specialiserade varor (containrar), snarare än uthyrning."
+31,J_58,47910,acceptable,GPT valde detaljhandel men verksamheten innefattar även logistik och paketering vilket kan motivera annan kod.
+32,K_66,70220,acceptable,"GPT valde företagskonsultverksamhet, vilket delvis passar, men verksamheten rör även marknadsföring av finansiella tjänster."
+33,G_46,45310,correct,GPT klassificerade korrekt som partihandel med fordonsdelar (audiosystem till bilar).
+34,I_55,71121,acceptable,"GPT valde teknisk konsultverksamhet vilket passar delvis, men beskrivningen inkluderar även hotell- och byggverksamhet."
+42,N_78,71121,correct,GPT valde teknisk konsultverksamhet som överensstämmer med byggledning och elektronikrelaterad konsulting.
+43,F_41,43320,correct,GPT valde en exakt kod för snickeri och måleri inom bygg – en korrekt och specifik matchning.
+44,G_45,46180,correct,GPT träffade rätt med partihandel som inkluderar förmedling av fordonsutrustning.
+49,J_62,61200,correct,GPT valde korrekt kod för drift av servrar och internetleverantörstjänster.
+52,K_66,64921,correct,GPT klassificerade korrekt som annan utlåningsverksamhet till privatpersoner.
+53,G_47,74201,correct,GPT valde en exakt kod för fotostudioverksamhet som även täcker detaljhandel med fotoprodukter.
+56,M_74,2562,acceptable,"GPT valde tillverkning av metallvaror vilket passar legotillverkning, men beskrivningen betonar marknadsföring och försäljning vilket kan motivera annan kod."
+59,N_82,8559,correct,"GPT klassificerade korrekt som annan utbildningsverksamhet, vilket passar konferenser och utbildningar."
+60,F_41,71121,correct,"GPT valde korrekt teknisk konsultkod för bygg-, projekt- och arbetsmiljörelaterad konsultverksamhet."
+61,M_70,71121,correct,"GPT klassificerade rätt som teknisk konsultverksamhet inom VA-projekt, utredningar och byggledning."
+65,S_96,4791,acceptable,"GPT valde detaljhandel vilket delvis passar, men verksamheten inkluderar också undervisning och hälsorådgivning."
+67,C_18,8219,correct,GPT valde en korrekt kod för print management och stödtjänster till trycksaksproduktion.
+70,K_66,82990,correct,GPT klassificerade korrekt som administrativt stöd och marknadsföring – en bred kod som täcker beskrivningen väl.
+71,M_74,70220,correct,"GPT valde korrekt kod för affärsutveckling, marknadsföring och kontakt med myndigheter – typiska uppgifter för företagskonsulter."
+78,L_68,5510,acceptable,"GPT valde hotellverksamhet vilket stämmer delvis, men beskrivningen innehåller även fastighetsförvaltning och byggverksamhet – blandad verksamhet."
+79,G_46,4777,correct,GPT klassificerade korrekt som detaljhandel med smycken.
+80,G_46,47641,correct,"GPT träffade rätt med detaljhandel av sportartiklar, vilket är exakt vad beskrivningen anger."
+82,K_66,64190,correct,GPT valde rätt kod för bankverksamhet och tillhörande finansiella tjänster.
+84,G_46,30120,correct,GPT valde korrekt kod för tillverkning av båtar och marina produkter – stämmer exakt med beskrivningen.
+86,G_46,10890,correct,GPT klassificerade rätt som tillverkning av kosttillskott och egenvårdsprodukter.
+89,F_42,3900,correct,GPT träffade rätt med kod för övriga anläggningsarbeten – rening av avfall och rökgaser faller inom detta.
+93,K_64,66120,correct,GPT valde korrekt kod för värdepappersmäklare och finansieringstjänster på kapitalmarknader.
+94,G_46,47710,correct,GPT klassificerade rätt som detaljhandel med kläder – lyxiga underkläder är ett tydligt exempel.
+99,F_42,41200,acceptable,"GPT valde bostads- och byggnadskonstruktion, vilket är rimligt, men entreprenadarbete kan ibland kräva bredare kod beroende på inriktning."
+100,M_71,41200,acceptable,"GPT valde byggverksamhet vilket täcker en del av beskrivningen, men återförsäljning, maskinuthyrning och konsulting antyder en mer blandad verksamhet."
