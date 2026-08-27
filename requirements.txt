@@ -1,0 +1,8 @@
+openai>=1.30
+python-dotenv>=1.0
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
