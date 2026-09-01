@@ -36,13 +36,8 @@ sit on. Scoring against them is circular, so the evaluation runs in two stages:
 automated scoring against the existing label, then manual grading against the official
 documentation.
 
-Two checks need no reference label at all and reach the same conclusion:
-
-- **The codes exist.** 100% of predictions are a real SNI class, checked against the
-  official code list rather than against the corpus.
-- **The labels are hard to learn.** TF-IDF and a linear model trained on 153,399 corpus
-  labels only reproduce 68.2% of them on held out rows. Some of that gap is genuinely
-  ambiguous descriptions, but it is consistent with the labels carrying real errors.
+One check needs no reference label at all: 100% of predictions are a real SNI class,
+verified against the official code list rather than against the corpus.
 
 ## What the code checks mean
 
@@ -64,6 +59,13 @@ of the time under zero shot and 93.0% under few shot. Where it missed, it picked
 final digit that does not exist: the model answers `46490` for a household goods
 wholesaler, and the list only publishes `46491`, `46492` and `46499`. Right business,
 wrong last digit.
+
+## Baseline for comparison
+
+A TF-IDF and linear model trained on 153,399 corpus rows, with the 500 graded rows held
+out, reproduces 68.2% of the corpus labels on a random held out split and 52.4% on the
+graded rows. The gap says the graded rows are harder than the corpus average, which fits
+them being taken from the head of the file rather than sampled.
 
 ## Pipeline
 

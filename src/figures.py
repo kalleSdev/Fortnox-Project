@@ -1,9 +1,8 @@
-"""Draw the figures used in the README.
+"""Draw the chart used in the README.
 
-Every chart is rendered twice, once for a light background and once for a dark
-one, so the README can show whichever matches the reader's GitHub theme. All the
-numbers come from results/metrics.json and results/baseline.json, so the figures
-cannot drift away from the analysis.
+Rendered twice, once for a light background and once for a dark one, so the
+README shows whichever matches the reader's GitHub theme. Every number comes from
+results/metrics.json, so the chart cannot drift away from the analysis.
 """
 
 import argparse
@@ -145,90 +144,17 @@ def figure_prompting(metrics, out_dir, mode):
     save(fig, out_dir, "prompting_strategy", mode, theme)
 
 
-def figure_systems(metrics, baseline, out_dir, mode):
-    """GPT-4o against a supervised model trained on the rest of the corpus."""
-    theme = THEMES[mode]
-    gpt = metrics["runs"]["zero_shot_500_adjudicated"]["division_agreement_pct"]
-    tfidf = round(100 * baseline["gpt_comparison_agreement"], 1)
-
-    rows = [
-        ("GPT-4o, zero shot,\nno training data", gpt),
-        (f"TF-IDF and linear model,\ntrained on {baseline['train_rows']:,} rows", tfidf),
-    ]
-
-    random_split = round(100 * baseline["random_test_agreement"], 1)
-    fig, ax = new_figure(
-        theme, 7.6, 2.7,
-        "Neither system reproduces the corpus labels",
-        f"Same 500 descriptions. The trained model reaches {random_split}% on a random\n"
-        "split of the corpus, so these rows are harder than average.",
-        top=0.72,
-    )
-    for i, (_, value) in enumerate(rows):
-        base = len(rows) - 1 - i
-        rounded_bar(ax, base, value, 0.30, theme["series"][0])
-        label(ax, value, base, f"{value:.1f}%", theme, weight="bold")
-
-    ax.set_yticks(range(len(rows)))
-    ax.set_yticklabels([name for name, _ in reversed(rows)], fontsize=9.5,
-                       color=theme["text"])
-    ax.set_xlim(0, 106)
-    ax.set_ylim(-0.55, len(rows) - 0.45)
-    ax.set_xticks([0, 25, 50, 75, 100])
-    ax.set_xticklabels(["0", "25", "50", "75", "100%"])
-    save(fig, out_dir, "system_comparison", mode, theme)
-
-
-def figure_stability(metrics, out_dir, mode):
-    """The same prompt run twice over the same descriptions."""
-    theme = THEMES[mode]
-    block = metrics["repeat_stability_few_shot"]
-    rows = [
-        ("Same five digit code", block["same_full_code_pct"]),
-        ("Same industry division", block["same_division_pct"]),
-    ]
-
-    fig, ax = new_figure(
-        theme, 7.6, 2.4,
-        "Repeat runs agree on the industry, not the final digit",
-        f"The same prompt run twice over the same {block['n']} descriptions.",
-        top=0.72,
-    )
-    for i, (_, value) in enumerate(rows):
-        base = len(rows) - 1 - i
-        rounded_bar(ax, base, value, 0.30, theme["series"][0])
-        label(ax, value, base, f"{value:.0f}%", theme, weight="bold")
-
-    ax.set_yticks(range(len(rows)))
-    ax.set_yticklabels([name for name, _ in reversed(rows)], fontsize=9.5,
-                       color=theme["text"])
-    ax.set_xlim(0, 106)
-    ax.set_ylim(-0.55, len(rows) - 0.45)
-    ax.set_xticks([0, 25, 50, 75, 100])
-    ax.set_xticklabels(["0", "25", "50", "75", "100%"])
-    save(fig, out_dir, "repeat_stability", mode, theme)
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--metrics", default="results/metrics.json")
-    parser.add_argument("--baseline", default="results/baseline.json")
     parser.add_argument("--out", default="figures")
     args = parser.parse_args()
 
     with open(args.metrics, encoding="utf-8") as f:
         metrics = json.load(f)
-    baseline = None
-    if os.path.exists(args.baseline):
-        with open(args.baseline, encoding="utf-8") as f:
-            baseline = json.load(f)
-
     os.makedirs(args.out, exist_ok=True)
     for mode in ("light", "dark"):
         figure_prompting(metrics, args.out, mode)
-        figure_stability(metrics, args.out, mode)
-        if baseline:
-            figure_systems(metrics, baseline, args.out, mode)
 
 
 if __name__ == "__main__":
