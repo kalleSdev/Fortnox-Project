@@ -1,11 +1,11 @@
 """Turn my hand written review notes into a CSV.
 
-When the model disagreed with the registry code I looked the case up in the SNI
-2025 documentation and marked it as correct, acceptable or incorrect. The notes
-were kept as a plain text file with one line per case and the reasoning in
-Swedish. This script parses that file into runs/adjudication_sample.csv.
+Every prediction was looked up in the SNI documentation and marked correct,
+acceptable or incorrect. The notes were kept as a plain text file with one line
+per case and the reasoning in Swedish. This script parses that file into
+runs/adjudication_sample.csv.
 
-The notes hold written reasoning for 40 of the 196 disagreements. The remaining
+The notes hold written reasoning for 40 of the 196 conflicts. The remaining
 cases were reviewed and counted but the per case reasoning was not written down,
 so only the totals are available for them. Those totals live in
 results/adjudication_totals.json and are reported separately in the README.

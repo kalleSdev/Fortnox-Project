@@ -1,4 +1,4 @@
-"""Classify Swedish business descriptions into SNI 2025 codes with GPT-4o.
+"""Classify Swedish business descriptions into SNI codes with GPT-4o.
 
 This is a rewrite of the script I used for the first experiments. Three things
 changed after looking at the results of those runs.
@@ -59,7 +59,7 @@ def row_cost(model, input_tokens, output_tokens):
 
 
 SYSTEM_PROMPT = (
-    "Du klassificerar svenska företagsbeskrivningar enligt SNI 2025. "
+    "Du klassificerar svenska företagsbeskrivningar enligt SNI. "
     "Svara alltid med enbart ett JSON-objekt med fältet sni, fem siffror utan "
     "punkter eller mellanslag, och fältet motivering, en mening på svenska."
 )
@@ -187,7 +187,7 @@ def build_messages(description, strategy, index):
     if strategy == "zero_shot":
         user = (
             "Beskrivning: " + description + "\n"
-            "Vilken SNI 2025-kod passar bäst? Svara med JSON."
+            "Vilken SNI-kod passar bäst? Svara med JSON."
         )
     elif strategy == "few_shot":
         examples = "\n\n".join(
@@ -202,7 +202,7 @@ def build_messages(description, strategy, index):
     else:
         candidates = "\n".join(code + " " + text for code, text in index.top_k(description))
         user = (
-            "Kandidatkoder ur SNI 2025:\n" + candidates + "\n\n"
+            "Kandidatkoder ur SNI:\n" + candidates + "\n\n"
             "Beskrivning: " + description + "\n"
             "Välj den kod ur listan ovan som passar bäst. Svara med JSON."
         )
@@ -251,7 +251,7 @@ def classify_row(client, model, temperature, description, strategy, index, valid
             {"role": "assistant", "content": raw},
             {
                 "role": "user",
-                "content": code + " finns inte i SNI 2025. Svara igen med en giltig femsiffrig kod.",
+                "content": code + " finns inte i SNI. Svara igen med en giltig femsiffrig kod.",
             },
         ]
 

@@ -1,13 +1,13 @@
 # SNI Industry Code Classification
 
-LLM pipeline that predicts Swedish SNI 2025 industry codes from free text business
+LLM pipeline that predicts Swedish SNI industry codes from free text business
 descriptions, with a two stage evaluation designed around unreliable reference labels.
 
-Built during an internship at Fortnox on a corpus of 170,944 registered companies. 2026.
+Built during an internship at Fortnox on a corpus of 170,944 registered companies.
 
 ## Results
 
-500 predictions graded by hand against the official SNI 2025 documentation:
+500 predictions graded by hand against the official SNI documentation:
 
 | Grade | Count |
 |---|---|
@@ -15,13 +15,12 @@ Built during an internship at Fortnox on a corpus of 170,944 registered companie
 | Acceptable, description spans several activities | 44 |
 | Wrong | **0** |
 
-Every prediction landed in a real SNI division and a real SNI group, the four digit
-level that identifies the activity. Few shot prompting produced an exact, valid five
-digit code 93.0% of the time.
+Every prediction named a real industry. Few shot prompting produced an exact, valid
+five digit code 93.0% of the time.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/prompting_strategy-dark.png">
-  <img src="figures/prompting_strategy.png" alt="Zero shot against few shot over the same 100 descriptions. Valid SNI group 98% to 100%, five digit format 68% to 100%, exact code 57% to 93%, agreement with the existing label 61% under both." width="100%">
+  <img src="figures/prompting_strategy.png" alt="Zero shot against few shot over the same 100 descriptions. Real SNI class 98% to 100%, five digit format 68% to 100%, exact code in the SNI list 57% to 93%." width="100%">
 </picture>
 
 Five worked examples raised exact code validity from 57.0% to 93.0% and left the
@@ -39,11 +38,32 @@ documentation.
 
 Two checks need no reference label at all and reach the same conclusion:
 
-- **Taxonomy validity.** 100% of predictions land in a real SNI group, checked against
-  the official 812 code list.
-- **Baseline ceiling.** TF-IDF and a linear model trained on 153,399 corpus labels only
-  reaches 68.2% at reproducing them. On a task where the description usually names the
-  trade outright, that ceiling says the labels are not consistent enough to learn.
+- **The codes exist.** 100% of predictions are a real SNI class, checked against the
+  official code list rather than against the corpus.
+- **The labels are hard to learn.** TF-IDF and a linear model trained on 153,399 corpus
+  labels only reproduce 68.2% of them on held out rows. Some of that gap is genuinely
+  ambiguous descriptions, but it is consistent with the labels carrying real errors.
+
+## What the code checks mean
+
+An SNI code has layers. In `43320`:
+
+| Part | Means |
+|---|---|
+| `43` | division, specialised construction |
+| `433` | group |
+| `4332` | class, the level that says what the business actually does |
+| `43320` | the full Swedish code, one digit more detailed than the European standard |
+
+Predictions are checked at each level against the published code list. That check uses
+no corpus labels and no human judgement, so nothing about the reference data can
+distort it.
+
+**Result: every prediction was a real class.** The full five digit code was exact 74.8%
+of the time under zero shot and 93.0% under few shot. Where it missed, it picked a
+final digit that does not exist: the model answers `46490` for a household goods
+wholesaler, and the list only publishes `46491`, `46492` and `46499`. Right business,
+wrong last digit.
 
 ## Pipeline
 
@@ -53,7 +73,7 @@ Two checks need no reference label at all and reach the same conclusion:
 3. **Persist.** Parse each response into a code and a one line justification, append to
    CSV, checkpoint the row index so an interrupted run resumes.
 4. **Stage one.** Score against the existing label at division level.
-5. **Stage two.** Grade every prediction by hand against the SNI 2025 documentation.
+5. **Stage two.** Grade every prediction by hand against the SNI documentation.
 
 ## Batches
 

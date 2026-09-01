@@ -3,9 +3,9 @@
 Four things are measured per batch, kept apart because the original project
 reported only the last one:
 
-  real group     the first four digits are a real SNI group, so the activity is right
+  real class     the first four digits are a real SNI class, so the activity is right
   well formed    the model returned five digits, in any format
-  valid code     those five digits are an exact entry in the SNI 2025 list
+  valid code     those five digits are an exact entry in the SNI list
   division       the first two digits match the label the company carries in the corpus
 
 Only the first three are correctness measures. The last is an agreement rate
@@ -61,7 +61,7 @@ def load_taxonomy(path="data/sni_codes.csv"):
     """The three levels of SNI a code can be checked against.
 
     SNI is NACE with one extra digit on the end. The first four digits are the
-    European group, which is what actually says what kind of business this is.
+    European class, which is what actually says what kind of business this is.
     The fifth is a Swedish subdivision below that. Checking only the full five
     digits conflates getting the business wrong with getting a national suffix
     wrong, and those are not the same mistake.
@@ -76,7 +76,7 @@ def load_taxonomy(path="data/sni_codes.csv"):
     return codes, {c[:4] for c in codes}, {c[:2] for c in codes}
 
 
-CODES, GROUPS, DIVISIONS = load_taxonomy()
+CODES, CLASSES, DIVISIONS = load_taxonomy()
 
 
 def score(run, row_ids=None):
@@ -84,7 +84,7 @@ def score(run, row_ids=None):
     n = len(ids)
     well_formed = sum(1 for i in ids if len(run[i]["model_code"]) == 5)
     valid = sum(1 for i in ids if run[i]["is_valid_sni"] == "1")
-    in_group = sum(1 for i in ids if run[i]["model_code"][:4] in GROUPS)
+    in_class = sum(1 for i in ids if run[i]["model_code"][:4] in CLASSES)
     in_division = sum(1 for i in ids if run[i]["model_code"][:2] in DIVISIONS)
     division = sum(
         1 for i in ids
@@ -93,7 +93,7 @@ def score(run, row_ids=None):
     return {
         "n": n,
         "real_division_pct": round(100 * in_division / n, 1),
-        "real_group_pct": round(100 * in_group / n, 1),
+        "real_class_pct": round(100 * in_class / n, 1),
         "well_formed_pct": round(100 * well_formed / n, 1),
         "valid_code_pct": round(100 * valid / n, 1),
         "division_agreement_pct": round(100 * division / n, 1),
@@ -213,7 +213,7 @@ def main():
         "conflicts_correct": 152,
         "conflicts_acceptable": 44,
         "note": (
-            "All 500 predictions were graded by hand against the SNI 2025 "
+            "All 500 predictions were graded by hand against the SNI "
             "documentation, including the rows that already agreed with the existing "
             "label. Written per case reasoning survives for 40 of them, in "
             "runs/adjudication_sample.csv. One reviewer, not blinded to which code "
@@ -230,7 +230,7 @@ def main():
 
     for name, m in metrics["runs"].items():
         print(f"batch {m['batch']}  {name:28s} n={m['n']:4d}  "
-              f"real group {m['real_group_pct']:5.1f}%  "
+              f"real class {m['real_class_pct']:5.1f}%  "
               f"exact code {m['valid_code_pct']:5.1f}%  "
               f"matches label {m['division_agreement_pct']:5.1f}%")
     print()

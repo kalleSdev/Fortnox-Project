@@ -19,7 +19,7 @@ stages instead of one.
 
 The registered codes in this corpus sit at division level, written as
 `sector_division`, for example `F_43` for specialised construction. There are 54
-distinct codes across 16 sectors. The official SNI 2025 list in
+distinct codes across 16 sectors. The official SNI list in
 `data/sni_codes.csv` goes three levels deeper, down to 812 five digit codes.
 
 That gap matters for reading the numbers. The model was asked for a five digit
@@ -30,24 +30,24 @@ compare against.
 ## Three levels, three different questions
 
 SNI is NACE with one extra digit. `43320` breaks down as division `43`,
-specialised construction, group `4332`, joinery installation, and the final `0` as
+specialised construction, class `4332`, joinery installation, and the final `0` as
 a Swedish subdivision that has no European equivalent.
 
 Scoring only the full five digits treats two very different mistakes as one. A
 model that answers `46490` for a wholesaler of household goods has understood the
-business correctly and picked a code that SNI 2025 happens to split into `46491`,
+business correctly and picked a code that SNI happens to split into `46491`,
 `46492` and `46499`. A model that answers `85591` for the same wholesaler has not
 understood anything. Both count as one error if you only check the exact code.
 
 So every run is scored at all three levels. Across the 500 reviewed rows the model
-produced a real SNI division 100% of the time and a real SNI group 100% of the
+produced a real SNI division 100% of the time and a real SNI class 100% of the
 time, while exact five digit codes came in at 74.8%. That spread is the whole
 story of where its errors live: the classification is sound and the notation is
 not.
 
-Of the 126 codes in that run that are not exact SNI 2025 entries, 77 are purely a
+Of the 126 codes in that run that are not exact SNI entries, 77 are purely a
 notation difference, `41.20` written where `41200` was meant, or a four digit
-group code. The other 46 carry a wrong final digit on a correct group. None sit
+class code. The other 46 carry a wrong final digit on a correct class. None sit
 outside the taxonomy.
 
 ## Why the numbers are called agreement and not accuracy
@@ -106,7 +106,7 @@ paired with the corpus as it exists now.
 
 ## Manual review
 
-Every one of the 500 predictions was looked up in the SNI 2025 documentation and
+Every one of the 500 predictions was looked up in the SNI documentation and
 marked correct, acceptable, or incorrect. Acceptable means the code is defensible
 but the description covers more than one activity and another code would also fit.
 The 304 rows that already agreed with the existing label were graded as well,
@@ -202,8 +202,8 @@ agreement rate between reviewers rather than one person's opinion.
 
 Validate the output against the code list during the run rather than after it, and
 validate it at every level of the taxonomy rather than only the full code. In the
-paired zero shot run 41.7% of the codes were not exact SNI 2025 entries while
-98.3% were still in a real SNI group, and those two numbers describe completely
+paired zero shot run 41.7% of the codes were not exact SNI entries while
+98.3% were still in a real SNI class, and those two numbers describe completely
 different situations. The original script could not tell them apart because it
 only ever compared the first two digits.
 

@@ -97,18 +97,20 @@ def figure_prompting(metrics, out_dir, mode):
     block = metrics["zero_vs_few_shot"]
     zero, few = block["zero_shot"], block["few_shot"]
 
+    # Only correctness checks go on this chart. Agreement with the corpus is a
+    # different kind of measure and belongs in the subtitle, not on the same axis.
     rows = [
-        ("Landed in a real SNI group", zero["real_group_pct"], few["real_group_pct"]),
-        ("Returned five digits", zero["well_formed_pct"], few["well_formed_pct"]),
-        ("Exact code exists in SNI 2025", zero["valid_code_pct"], few["valid_code_pct"]),
-        ("Same division as the register", zero["division_agreement_pct"], few["division_agreement_pct"]),
+        ("Real SNI class", zero["real_class_pct"], few["real_class_pct"]),
+        ("Five digit format", zero["well_formed_pct"], few["well_formed_pct"]),
+        ("Exact code in the SNI list", zero["valid_code_pct"], few["valid_code_pct"]),
     ]
 
     fig, ax = new_figure(
-        theme, 7.6, 4.3,
-        "Few shot examples fixed the fifth digit, not the classification",
-        f"Same {zero['n']} descriptions through both prompts, GPT-4o at temperature 0.2",
-        top=0.79,
+        theme, 7.6, 3.5,
+        "Few shot examples fixed the code format",
+        f"Same {zero['n']} descriptions through both prompts. The industry chosen did not\n"
+        f"change: {few['division_agreement_pct']:.1f}% agreement with the corpus under both prompts.",
+        top=0.74,
     )
     height = 0.26
     gap = 0.06
@@ -157,9 +159,9 @@ def figure_systems(metrics, baseline, out_dir, mode):
     random_split = round(100 * baseline["random_test_agreement"], 1)
     fig, ax = new_figure(
         theme, 7.6, 2.7,
-        "Agreement with the registered code, same 500 descriptions",
-        f"The supervised model reaches {random_split}% on a random split of the corpus,\n"
-        "so these 500 rows are harder than average",
+        "Neither system reproduces the corpus labels",
+        f"Same 500 descriptions. The trained model reaches {random_split}% on a random\n"
+        "split of the corpus, so these rows are harder than average.",
         top=0.72,
     )
     for i, (_, value) in enumerate(rows):
@@ -182,14 +184,14 @@ def figure_stability(metrics, out_dir, mode):
     theme = THEMES[mode]
     block = metrics["repeat_stability_few_shot"]
     rows = [
-        ("Identical five digit code", block["same_full_code_pct"]),
-        ("Identical division", block["same_division_pct"]),
+        ("Same five digit code", block["same_full_code_pct"]),
+        ("Same industry division", block["same_division_pct"]),
     ]
 
     fig, ax = new_figure(
         theme, 7.6, 2.4,
-        "The same prompt run twice does not give the same code",
-        f"Two identical few shot runs over the same {block['n']} descriptions, temperature 0.2",
+        "Repeat runs agree on the industry, not the final digit",
+        f"The same prompt run twice over the same {block['n']} descriptions.",
         top=0.72,
     )
     for i, (_, value) in enumerate(rows):

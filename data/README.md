@@ -2,12 +2,12 @@
 
 ## What is in this repository
 
-`sni_codes.csv` is the official SNI 2025 code list, 812 five digit codes with
+`sni_codes.csv` is the official SNI code list, 812 five digit codes with
 their Swedish names, plus the division and sector levels above them. SNI is
 Sweden's implementation of NACE and the list is published by Statistics Sweden.
 
 The run outputs in `../runs/` hold the row number, the registered code, the code
-the model returned, whether that code exists in SNI 2025, and the model's one line
+the model returned, whether that code exists in SNI, and the model's one line
 reasoning in Swedish. They do not contain the business descriptions themselves.
 
 ## What is not in this repository

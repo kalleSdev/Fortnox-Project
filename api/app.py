@@ -39,7 +39,7 @@ MAX_BATCH = 25
 
 app = FastAPI(
     title="SNI classification",
-    description="Assigns SNI 2025 industry codes to Swedish business descriptions.",
+    description="Assigns SNI industry codes to Swedish business descriptions.",
     version="1.0.0",
 )
 

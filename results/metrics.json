@@ -4,7 +4,7 @@
       "batch": "A",
       "n": 600,
       "real_division_pct": 100.0,
-      "real_group_pct": 99.7,
+      "real_class_pct": 99.7,
       "well_formed_pct": 84.5,
       "valid_code_pct": 74.7,
       "division_agreement_pct": 61.8,
@@ -17,7 +17,7 @@
       "batch": "B",
       "n": 500,
       "real_division_pct": 100.0,
-      "real_group_pct": 100.0,
+      "real_class_pct": 100.0,
       "well_formed_pct": 84.0,
       "valid_code_pct": 74.8,
       "division_agreement_pct": 60.8,
@@ -30,7 +30,7 @@
       "batch": "C",
       "n": 115,
       "real_division_pct": 100.0,
-      "real_group_pct": 100.0,
+      "real_class_pct": 100.0,
       "well_formed_pct": 100.0,
       "valid_code_pct": 93.0,
       "division_agreement_pct": 61.7,
@@ -43,7 +43,7 @@
       "batch": "D",
       "n": 100,
       "real_division_pct": 100.0,
-      "real_group_pct": 100.0,
+      "real_class_pct": 100.0,
       "well_formed_pct": 100.0,
       "valid_code_pct": 91.0,
       "division_agreement_pct": 59.0,
@@ -63,7 +63,7 @@
     "zero_shot": {
       "n": 100,
       "real_division_pct": 100.0,
-      "real_group_pct": 98.0,
+      "real_class_pct": 98.0,
       "well_formed_pct": 68.0,
       "valid_code_pct": 57.0,
       "division_agreement_pct": 61.0,
@@ -75,7 +75,7 @@
     "few_shot": {
       "n": 100,
       "real_division_pct": 100.0,
-      "real_group_pct": 100.0,
+      "real_class_pct": 100.0,
       "well_formed_pct": 100.0,
       "valid_code_pct": 93.0,
       "division_agreement_pct": 61.0,
@@ -103,7 +103,7 @@
   "few_shot_repeat_run": {
     "n": 100,
     "real_division_pct": 100.0,
-    "real_group_pct": 100.0,
+    "real_class_pct": 100.0,
     "well_formed_pct": 100.0,
     "valid_code_pct": 91.0,
     "division_agreement_pct": 59.0,
@@ -124,7 +124,7 @@
     "verdict_incorrect": 0,
     "conflicts_correct": 152,
     "conflicts_acceptable": 44,
-    "note": "All 500 predictions were graded by hand against the SNI 2025 documentation, including the rows that already agreed with the existing label. Written per case reasoning survives for 40 of them, in runs/adjudication_sample.csv. One reviewer, not blinded to which code came from the model."
+    "note": "All 500 predictions were graded by hand against the SNI documentation, including the rows that already agreed with the existing label. Written per case reasoning survives for 40 of them, in runs/adjudication_sample.csv. One reviewer, not blinded to which code came from the model."
   },
   "sampling": {
     "corpus_rows": 170944,
